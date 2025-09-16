@@ -1,5 +1,3 @@
-# Fed 3
-
 MiceCraft is compatible with the FED3 device [FED3 Official website](https://kravitzlab.com/fed3) by Kravitz Lab
 
 The FED3 device can be controlled live by MiceCraft.
