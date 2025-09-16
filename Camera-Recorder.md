@@ -7,10 +7,10 @@ A timestamp is always displayed in overlay to the capture.
 
 ## General call.
 
-- deviceNumber is 0 by default, using the first available webcam on the system. Note that you can record the virtual webcam produced by OBS 🥳 
-- bufferDuration is the number of second of video that will be kept in memory
-- showStream displays the window with the current live view + the timestamp overlay. This window cannot be closed by the user.
-- filePrefix is a string to add before the auto-generated name for each video
+- **deviceNumber** is 0 by default, using the first available webcam on the system. Note that you can record the virtual webcam produced by OBS 🥳 
+- **bufferDuration** is the number of second of video that will be kept in memory
+- **showStream** displays the window with the current live view + the timestamp overlay. This window cannot be closed by the user.
+- **filePrefix** is a string to add before the auto-generated name for each video
 ```python
 camRecorder = CameraRecorder( deviceNumber = 0, bufferDurationS=20, showStream = True, filePrefix="" )
 ```
