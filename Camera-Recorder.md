@@ -1,5 +1,3 @@
-# Camera Recorder
-
 The purpose of the CameraRecorder is to manage you monitoring webcams.
 You can use this object to record in a .mp4 format your webcams.
 Also, the main purpose of this object is to record a specific event to avoid recording all the experiment, ending up with a huge file that nobody will watch. For instance, if you want to capture what is happening around a lever press, you can launch a record in one line of code when you have the lever press event, that will automatically capture the video feed of what happened 5s before and 5s after the event.
