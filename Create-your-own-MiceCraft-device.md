@@ -44,7 +44,7 @@ class Lever(object):
         self.comManager = ComManager( comPort, self.comListener, alarmName = "Lever" )
 ```
 > [!NOTE]
-> the default bauds rate of the ComManager is 115200. you can change it with the argument _baudrate=_.
+> the default baud rate of the ComManager is 115200. you can change it with the argument _baudrate=_.
 
 We will now define the _self.comListener_ function. In this comListener callback, we will receive the "press" and "release" messages from the Arduino.
 
