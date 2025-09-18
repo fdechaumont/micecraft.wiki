@@ -1,11 +1,8 @@
 In this example, we will create a simple device based on Arduino. We will base this example by re-creating a simple version of the [[Lever]] of MiceCraft.
 
-# Creating a device in MiceCraft
-
 To create a device for MiceCraft, we need to write at least:
 1. The arduino code.
 2. A python code able to communicate with your device. If you use the [[ComManager]] this is super easy, and the connection/deconnection is managed for you.
-
 
 Then you can extend the functionalities of your device by adding the followings options:
 * Alarm management
@@ -20,7 +17,7 @@ Let's code it !
 > [!TIP]  
 > Practically, you may start by the arduino code, and you will surely go back and forth between your arduino code and your driver code as you implement function. For the purpose of the example, we start by writing the python-side driver.
 
-## Writing the python-side driver.
+# Writing the python-side driver.
 
 First, let's define what our driver will have to manage:
 
@@ -228,7 +225,7 @@ class Lever(object):
 
 ```
 
-## Writing the arduino code
+# Writing the arduino code
 
 The following is the complete Arduino code. (I used a Nano version for this example)
 
