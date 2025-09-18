@@ -15,11 +15,13 @@ Then you can extend the functionalities of your device by adding the followings 
   * adding right-click menu on your widget to let people control it from the interface (and enable [[Testing experiment without animals]] )
 * A description and blueprints to reproduce your hardware.
 
+Let's code it ! 
+
+> [!TIP]  
+> Practically, you may start by the arduino code, and you will surely go back and forth between your arduino code and your driver code as you implement function. For the purpose of the example, we start by writing the python-side driver.
+
 ## Writing the python-side driver.
 
-Practically, you may start by the arduino code, and you will surely go back and forth between your arduino code and your driver code as you implement function. For the purpose of the example, we start by writing the driver.
-
-### The driver
 First, let's define what our driver will have to manage:
 
 > [!IMPORTANT]  
@@ -91,6 +93,289 @@ As you see, there is a _self.deviceListenerList_ that needs to be defined. We wi
     def removeDeviceListener(self , listener ):
         self.deviceListenerList.remove( listener )
 ```
+
+Our code is now able to read the press and release state of the lever, and send it to our listener !
+Here is the full code so far is:
+
+```python
+import logging
+from micecraft.soft.ComManager.ComManager import ComManager
+from micecraft.soft.DeviceEvent.DeviceEvent import DeviceEvent
+
+class Lever(object):
+
+    def __init__(self, comPort, name="Lever"):
+        
+        # instantiate the ComManager to send/receive commands to/from the arduino
+        self.comManager = ComManager( comPort, self.comListener, alarmName = "Lever" )
+        self.deviceListenerList = []
+
+    def comListener(self , event ):
+                        
+        if event.description == "release":
+            self.release()
+                        
+        if event.description == "press":
+            self.press()
+
+    def fireEvent(self, deviceEvent ):
+        for listener in self.deviceListenerList:
+            listener( deviceEvent )
+
+    def addDeviceListener(self , listener ):
+        self.deviceListenerList.append( listener )
+        
+    def removeDeviceListener(self , listener ):
+        self.deviceListenerList.remove( listener )
+
+```
+
+We now want to add the lightOn and Off feature, we also want to be able to change the pin where the light is connected on the arduino too, so we add those lines:
+
+```python
+    def lightOn(self ):
+        self.light( True )
+        
+    def lightOff(self ):
+        self.light( False )
+
+    def light(self , on, pinNumber=11, pwm=255 ):
+        if on:
+            order = f"lightOn {pinNumber},{pwm}"
+            self.log( order )
+            self.send( order )
+            self.fireEvent( DeviceEvent( "Lever", self, "lightOn" ) )
+            self._lightOn = True
+        else:
+            order = f"lightOff {pinNumber}"
+            self.log( order )
+            self.send( order )
+            self.fireEvent( DeviceEvent( "Lever", self, "lightOff" ) )
+            self._lightOn = False
+```
+... and we add self._lightOn=False to our constructor.
+
+We need to create our _self.send_ function:
+```python
+    def send(self, message ):
+        
+        if self.comManager.send(message) == False:
+            self.log( f"Can't send message to device: {message}" )
+```
+
+Note that we keep the state of the light in our driver, so that the user can get it. Let's enable that with this next code (and we can even add a switchlight code):
+
+```python
+    def isLightOn(self ):
+        return self._lightOn
+    
+    def switchLight(self):
+        if self._lightOn:
+            self.light( False )
+        else:
+            self.light( True )
+
+```
+
+Our driver is complete !
+
+Here is the full code:
+```python
+import logging
+from micecraft.soft.ComManager.ComManager import ComManager
+from micecraft.soft.DeviceEvent.DeviceEvent import DeviceEvent
+
+class Lever(object):
+
+    def __init__(self, comPort, name="Lever"):
+        
+        # instantiate the ComManager to send/receive commands to/from the arduino
+        self.comManager = ComManager( comPort, self.comListener, alarmName = "Lever" )
+        self.deviceListenerList = []
+        self._lightOn = False
+
+    def comListener(self , event ):
+                        
+        if event.description == "release":
+            self.release()
+                        
+        if event.description == "press":
+            self.press()
+
+    def fireEvent(self, deviceEvent ):
+        for listener in self.deviceListenerList:
+            listener( deviceEvent )
+
+    def addDeviceListener(self , listener ):
+        self.deviceListenerList.append( listener )
+        
+    def removeDeviceListener(self , listener ):
+        self.deviceListenerList.remove( listener )
+
+    def send(self, message ):
+        
+        if self.comManager.send(message) == False:
+            self.log( f"Can't send message to device: {message}" )
+
+    def isLightOn(self ):
+        return self._lightOn
+    
+    def switchLight(self):
+        if self._lightOn:
+            self.light( False )
+        else:
+            self.light( True )
+
+```
+
+## Writing the arduino code
+
+The following is the complete Arduino code. (I used a Nano version for this example)
+
+> [!IMPORTANT]
+> * One pitfall is the communication between the Arduino and your python-driver. So I wrote the _receiveSerialData()_ function to handle incomplete messages, so that you just need to process messages when _incomingString_ is not "".
+> * In this example, the driver can directly send the pin number of the Arduino where the led light is connected. A [PWM](https://docs.arduino.cc/learn/microcontrollers/analog-output/) also is expected to set the intensity of the light.
+
+```c++
+
+#include <Wire.h>
+
+// Lever control / Fabrice de Chaumont
+
+int LED_PIN = 11; // but any pin can be controlled ( nano PWM pins are 9,10,11,3,5,6 on atMega328p )
+int LIDAR_PIN = 3;
+
+int currentState = 10;
+
+//Setup
+void setup() {
+  
+  pinMode( LED_PIN, OUTPUT);
+  pinMode( LIDAR_PIN, INPUT ); // The Lidar detects the lever position
+  
+  Serial.begin( 115200 );
+  Serial.setTimeout( 50 );
+  
+  digitalWrite( LED_PIN, LOW );
+  Serial.println("Lever control started.");
+}
+
+String stringBuffer="";
+
+String receiveSerialData() {
+    
+    char rc;
+    char endMarker = '\n';
+
+    while (Serial.available() > 0 )
+    {
+      rc = Serial.read();
+      if (rc != endMarker) {
+        stringBuffer+=rc;
+      }else
+      {
+        String dataReceived = stringBuffer;
+        stringBuffer = "";
+        return dataReceived;
+      }
+    }
+    return "";
+
+}
+
+//Loop
+void loop() {
+
+  int r = digitalRead(LIDAR_PIN);
+  if ( currentState != r )
+  {
+    if ( r )
+    {
+      Serial.println("press");
+    }else
+    {
+      Serial.println("release");
+    }
+    currentState = r;
+  }
+
+  String incomingString = receiveSerialData();
+  if ( incomingString != "" )  // read incoming orders  
+  { 
+    
+    incomingString.trim();
+    
+    if( incomingString.startsWith( "lightOn" ) )
+    {
+
+      char buffer[200];
+      
+      int ind1 = incomingString.indexOf(' ');
+      if ( ind1 == -1 )
+      {
+        Serial.println( "Error: argument missing(pos1). should be: lightOn n(1-3),pwm (0-255) example: lightOn 1,128" );
+        return;
+      }
+
+      int ind2 = incomingString.indexOf(',');
+      if ( ind2 == -1 )
+      {
+        Serial.println( "Error: argument missing(pos2). should be: lightOn n(1-3),pwm (0-255) example: lightOn 1,128" );
+        return;
+      }
+
+      int ind3 = incomingString.length();
+
+      incomingString.substring(ind1+1, ind2).toCharArray( buffer, 200 );
+      int number = atoi( buffer );
+
+      incomingString.substring(ind2+1, ind3).toCharArray( buffer, 200 );
+      int pwm = atoi( buffer );
+
+      Serial.println( incomingString );      
+      pinMode( number , OUTPUT); 
+      analogWrite( number , pwm ); 
+    }
+  
+    
+  if ( incomingString.startsWith( "lightOff" ) )
+    {
+      //Serial.println( incomingString );      
+
+      char buffer[200];
+      
+      int ind1 = incomingString.indexOf(' ');
+      if ( ind1 == -1 )
+      {
+        Serial.println( "Error: argument missing(pos1). should be: lightOff n(1-3)example: lightOff 1" );
+        return;
+      }
+      //Serial.println( ind1 );      
+
+      int ind2 = incomingString.length();
+      
+      //Serial.println( ind2 );      
+
+      incomingString.substring(ind1+1, ind2 ).toCharArray( buffer, 200 );
+      //Serial.println( "ok" );      
+      int number = atoi( buffer );
+
+
+      Serial.println( incomingString );      
+      //Serial.println( number );
+      pinMode( number , OUTPUT); // led
+      digitalWrite( number , LOW ); 
+      
+
+
+    }
+  
+  }
+    
+}
+
+```
+
 
 
 # Other hardware
