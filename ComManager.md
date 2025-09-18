@@ -46,7 +46,7 @@ Note that a device can get lost for the following reasons:
 In case of problem, you will receive messages when the device is lost, each n minutes when the device is still lost, and eventually one message to tell you the device is back online (see alarm section for more information about alarms).
 
 ```python
-comManager = ComManager( "COM20", comListener, alarmName="My device" )
+comManager = ComManager( "COM20", comListener, alarmName="My device alarm" )
 ```
 
 # Check if you are connected:
