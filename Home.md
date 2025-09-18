@@ -2,10 +2,39 @@ MiceCraft
 
 # The MiceCraft eco-system
 
+The goal of MiceCraft is to provided everything you need to create, control, monitor and analyze your rodent experiments. Live.
+
+
+
+## Devices included in MiceCraft
+
+Here is the list of devices supported by MiceCraft:
+
+| Device name | Description |
+| --- | ---- |
+| [[Fed 3]] | The original Fed 3 device to deliver pellets with 2 nose pokes |
+| Lever | Lever press device |
+| Light | Simple lightning module with 3 leds |
+| Gate | Sorts the animals in the experiment. Allow access to animals to specific area, limit number of animals. |
+| Room Sensor | Reads temperature, humidity, light, shocks, noise level of the environment |
+| Touch Screen | Touch screen device |
+| Water Pump | Provide water/sugar+water/liquids. Can flush delivery. |
+| TTL | Sends TTL signals via Arduino |
+| Your device | See [[Create your own MiceCraft device]] section |
+
+
+## Extends with your device
+
+MiceCraft handles everything you don't want to deal with like the Gates, the alarms (...). Now you want to plug you super-specific device from your lab into MiceCraft so that everythings runs together. That's quite simple ! Look at the [[Create your own MiceCraft device]] section.
+Then, if you want to advertise you MiceCraft device and make it popular, I will be happy to add it in the list.
+
 # Setting up an experiment
 
-# Creating your device (or adapting your lab-specific device to MiceCraft)
+## Creating your protocol
 
-# Device List
+## Creating your visual monitoring interface
 
-[[Fed 3]]
+## Creating your analysis pipeline
+
+The MiceCraft-Reports let you create reports on you experiments. 
+
