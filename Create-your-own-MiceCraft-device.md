@@ -1,3 +1,5 @@
+# Introduction
+
 In this example, we will create a simple device based on Arduino. We will base this example by re-creating a simple version of the [[Lever]] of MiceCraft.
 
 To create a device for MiceCraft, we need to write at least:
@@ -373,7 +375,14 @@ void loop() {
 
 ```
 
+# Creating the graphical component
+Providing live visual feedback / monitoring of the state of your device
 
+# Displaying alarms linked to your device.
+displaying alarms linked to your device.
+
+# Adding right-click menu on your widget to let people control it from the interface
+some context
 
 # Other hardware
 
