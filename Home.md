@@ -13,13 +13,13 @@ Here is the list of devices supported by MiceCraft:
 | Device name | Description |
 | --- | ---- |
 | [[Fed 3]] | The original Fed 3 device to deliver pellets with 2 nose pokes |
-| Lever | Lever press device |
-| Light | Simple lightning module with 3 leds |
-| Gate | Sorts the animals in the experiment. Allow access to animals to specific area, limit number of animals. |
-| Room Sensor | Reads temperature, humidity, light, shocks, noise level of the environment |
+| [[Lever]] | Lever press device |
+| [[Light]] | Simple lightning module with 3 leds |
+| [[Gate]] | Sorts the animals in the experiment. Allow access to animals to specific area, limit number of animals. |
+| [[Room Sensor]] | Reads temperature, humidity, light, shocks, noise level of the environment |
 | [[Touch Screen]] | Touch screen device |
-| Water Pump | Provide water/sugar+water/liquids. Can flush delivery. |
-| TTL | Sends TTL signals via Arduino |
+| [[Water Pump]] | Provide water/sugar+water/liquids. Can flush delivery. |
+| [[TTL]] | Sends TTL signals via Arduino |
 | Your device | See [[Create your own MiceCraft device]] section |
 
 
