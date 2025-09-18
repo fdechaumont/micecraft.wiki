@@ -1,6 +1,6 @@
 # Introduction
 
-In this example, we will create a simple device based on Arduino. We will base this example by re-creating a simple version of the [[Lever]] of MiceCraft.
+In this example, we will create a simple device based on [Arduino](https://www.arduino.cc/). We will base this example by re-creating a simple version of the [[Lever]] of MiceCraft.
 
 To create a device for MiceCraft, we need to write at least:
 1. The arduino code.
@@ -24,8 +24,8 @@ Let's code it !
 First, let's define what our driver will have to manage:
 
 > [!IMPORTANT]  
-> * It will receive the press and release state from the arduino
-> * The lever is equiped with a LED that the user can control, so it can send the lightOn and lightOff state to the arduino
+> * It will receive the press and release state from the arduino. (The arduino detects the lever position with a lidar).
+> * The lever is equipped with a LED that the user can control, so it can send the lightOn and lightOff state to the arduino
 
 * We first create a python file with the definition of our device as an object, so that user can instantiate it in their code.
 * We also add the communication component and its callback (listener is quite inspired by the java listener idea)
@@ -46,7 +46,7 @@ class Lever(object):
 > [!NOTE]
 > the default bauds rate of the ComManager is 115200. you can change it with the argument _baudrate=_.
 
-We will now define the _self.comListener_ function. In this comListener callback, we want to receive the "press" and "release" messages.
+We will now define the _self.comListener_ function. In this comListener callback, we will receive the "press" and "release" messages from the Arduino.
 
 ```python
     def comListener(self , event ):
@@ -59,7 +59,7 @@ We will now define the _self.comListener_ function. In this comListener callback
 ```
 
 We now need to implement the _self.release()_ and _self.press()_ functions.
-* In those function we will fire an event to the devices that are connected (listening) to our Lever.
+* In those function we will fire an event repeating what the Arduino sent us to the devices that are connected (listening) to our Lever.
 
 > [!IMPORTANT]
 > * Several objects in the user code can register to listen to your device. This is up to the design of your user.
