@@ -28,8 +28,7 @@ The _DeviceEvent_ contains the generic name of the device, the instance of the c
     callBack( myDeviceEvent )
 ```
 
-# Examples
-## Sending messages:
+# Using the DeviceEvent to send messages
 
 Typically, if you send events within your object, you need other objects to be able to register to receive your messages. So you should get a structure like this one in your object:
 
@@ -53,7 +52,10 @@ class YourObject(object):
 > [!TIP]
 > Note that several objects can register to your object to listen to it.
 
-## How client/user is expected to use it:
+> [!TIP]
+> You can also use the _DeviceEvent_ to send messages between object, no need to have devices to use it.
+
+# How client/user is expected to use it:
 
 * You can expect your user to check on the _deviceType_ to get the generic name of the device ("gate","lever","fed3","touchscreen")...
 * The user will check the source (the caller) by comparing the _deviceObject_ to the instance he should have stored.
