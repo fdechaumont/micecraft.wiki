@@ -1,12 +1,20 @@
-MiceCraft can send email to you 🥳 
+MiceCraft can send emails to you 🥳📫
 
 * Send news about an experiment (experiment started / phase reached )
-* Relay alarms: it will send you an email if an alarm exists, and another one if the alarm stops.
-* Your event: Sending mail for the purpose you need
-* Supports files: You can send files per mail with this API
+* You can send files per mail with this mini-API
 
 # General use
 
-## Setting up your credentials
+```python
+from micecraft.soft.mail.Mail import Mail
 
-# Examples
+# config mail (will apply to any instance of Mail)
+Mail.config(port, smtp_server_domain_name, sender_mail, password)
+
+mail = Mail()
+mail.send(self, emails, subject, content , files = None ):
+```
+
+> [!TIP]
+> You can use mail.sendThreaded to avoid waiting for the mail to be sent.
+
