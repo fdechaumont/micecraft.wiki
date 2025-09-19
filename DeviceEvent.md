@@ -18,7 +18,9 @@ class DeviceEvent(object):
 
 ```
 
-For instance, if an object needs to send an event to another, it will create an event and fire it to listener.
+# Basic usage example:
+
+If an object needs to send an event to another, it will create an event and fire it to listener.
 The _DeviceEvent_ contains the generic name of the device, the instance of the caller, a description and a data field specific to the caller.
 
 ```python
