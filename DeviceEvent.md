@@ -56,7 +56,7 @@ class YourObject(object):
 * You can expect your user to check on the _deviceType_ to get the generic name of the device ("gate","lever","fed3","touchscreen")...
 * The user will check the source (the caller) by comparing the _deviceObject_ to the instance he should have stored.
 * Description will most likely be parsed to search for specific strings in it.
-* Data field is specific to the caller and can typically be a list of arguments or values.
+* Data field is specific to the caller and can typically be a list of values.
 
 > [!NOTE]
 > User will tend to use the same callback for all the devices and sort events in the same function.
