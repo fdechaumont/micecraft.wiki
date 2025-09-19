@@ -1,6 +1,6 @@
 MiceCraft comes with an Alarm layer to get feedback when a device is not working or is disconnected.
 
-# Setting up an alarm with email
+# Setting up an alarm that will send you emails
 
 In this example, we create an alarm and we get back to normal after a few seconds
 
@@ -21,4 +21,16 @@ time.sleep( 5 )
 
 alarm1.sendAlarmMail( AlarmState.ALARM_OFF , "Status is back to normal" )
 
+```
+
+> [!TIP]
+> Note that once the Mail credentials and Alarm mails are set, all the MiceCraft devices will use this channel to send alarms.
+
+> [!TIP]
+> _setTimeBetweenMailInS_ let you choose the frequency of mail repetition when an alarm is still on. Default is 10 minutes.
+
+# Check if alarm is on
+
+```python
+alarm1.isAlarmOn()
 ```
