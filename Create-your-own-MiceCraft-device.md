@@ -377,7 +377,10 @@ void loop() {
     
 }
 
+
 ```
+> [!TIP]
+> You can add the "hello" support on your device, that will answer with "Hello, i am a *deviceType* / driver v_x_._x_"
 
 # Creating the graphical component
 Providing live visual feedback / monitoring of the state of your device
