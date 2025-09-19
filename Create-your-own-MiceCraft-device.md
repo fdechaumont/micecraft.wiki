@@ -364,12 +364,16 @@ void loop() {
       //Serial.println( number );
       pinMode( number , OUTPUT); // led
       digitalWrite( number , LOW ); 
-      
 
+    }
 
+    if ( incomingString.equals( "hello" ) )
+    {
+      Serial.println("Hello, i am a *lever* / driver v2.0");
     }
   
   }
+
     
 }
 
