@@ -53,7 +53,7 @@ class YourObject(object):
 > Note that several objects can register to your object to listen to it.
 
 > [!TIP]
-> You can also use the _DeviceEvent_ to send messages between object, no need to have devices to use it.
+> You can also use the _DeviceEvent_ to send messages between objects, no need to have devices to use it.
 
 # How client/user is expected to use it:
 
