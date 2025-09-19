@@ -51,7 +51,7 @@ class YourObject(object):
 > [!TIP]
 > Note that several objects can register to your object to listen to it.
 
-## How client/user will use it:
+## How client/user is expected to use it:
 
 * You can expect your user to check on the _deviceType_ to get the generic name of the device ("gate","lever","fed3","touchscreen")...
 * The user will check the source (the caller) by comparing the _deviceObject_ to the instance he should have stored.
