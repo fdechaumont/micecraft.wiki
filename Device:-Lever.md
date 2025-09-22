@@ -95,12 +95,14 @@ class WVisualExperiment(QWidget):
     
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
+        self.shuttingDown = False
         
         print("Starting visual experiment...")
                 
     def shutdown(self):
         
         print("Exiting...")
+        self.shuttingDown = True
         self.lever.shutdown()
         print("Done.")
         
@@ -162,7 +164,7 @@ if __name__ == "__main__":
     
     sys.excepthook = excepthook
     
-    def exitHandler():
+    def exitHandler():        
         visualExperiment.shutdown()
         
     
@@ -174,7 +176,6 @@ if __name__ == "__main__":
     visualExperiment.show()
         
     sys.exit( app.exec() )
-        
 ```
 This provides the following display:
 
