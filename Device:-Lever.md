@@ -1,5 +1,7 @@
 The lever is a device that the animals can press, with a LED on it.
 
+<img width="313" height="265" alt="image" src="https://github.com/user-attachments/assets/a90872b4-5ea9-48c7-9a5b-3e16e01deca2" />
+
 * This lever is very sensitive, it is very easy for the mice to press it.
 * Heavy duty: the mechanism is very simple, low friction and the sensor to detect the lever movement is a lidar
 * Runs with an Arduino Nano
@@ -14,9 +16,7 @@ The lever is a device that the animals can press, with a LED on it.
 * LightOn ( this event is returned when the user command a switch light On )
 * LightOff ( this event is returned when the user command a switch light Off )
 
-
-<img width="313" height="265" alt="image" src="https://github.com/user-attachments/assets/a90872b4-5ea9-48c7-9a5b-3e16e01deca2" />
-
+## Blueprints:
 
 # Example:
 
