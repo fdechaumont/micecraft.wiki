@@ -139,4 +139,6 @@ result:
 
 <img alt="image" src="https://github.com/user-attachments/assets/fc77cdd1-62d7-4a7b-9751-6562fd3e923a" />
 
+## Upload your website to your ftp
 
+todo
