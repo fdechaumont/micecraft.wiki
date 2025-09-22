@@ -27,7 +27,7 @@ Right click on the lever to get this menu.
 
 <img width="329" height="254" alt="image" src="https://github.com/user-attachments/assets/bfd672b3-b0f8-42a1-8416-0c5f0267b1be" />
 
-> [!TIPS]
+> [!TIP]
 > You can use this menu to send event to your experiment program to test your code.
 
 # Example:
