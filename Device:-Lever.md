@@ -21,6 +21,15 @@ The lever is a device that the animals can press, with a LED on it.
 > [!NOTE]
 > Will be released on publication
 
+## Context Menu
+
+Right click on the lever to get this menu.
+
+<img width="329" height="254" alt="image" src="https://github.com/user-attachments/assets/bfd672b3-b0f8-42a1-8416-0c5f0267b1be" />
+
+> [!TIPS]
+> You can use this menu to send event to your experiment program to test your code.
+
 # Example:
 
 In this example, we create a lever, and we listen to its events.
