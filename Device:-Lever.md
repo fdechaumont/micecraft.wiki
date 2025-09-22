@@ -9,6 +9,12 @@ The lever is a device that the animals can press, with a LED on it.
 > [!NOTE]
 > We tested this device with mice and rats.
 
+- [x] Documentation
+- [x] Examples
+- [ ] Blueprint
+- [x] Manage Alarms
+- [x] Auto-Reconnect
+
 ## Events produced:
 
 * Lever press
