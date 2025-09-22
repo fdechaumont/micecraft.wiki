@@ -4,6 +4,12 @@ MiceCraft
 
 The goal of MiceCraft is to provided everything you need to create, control, monitor and analyze your rodent experiments. Live.
 
+MiceCraft:
+* Create your experiment
+* Print it
+* Monitor
+* Control
+* Analyse
 
 
 ## Devices included in MiceCraft
@@ -21,6 +27,9 @@ Here is the list of devices supported by MiceCraft:
 | [[Device: Water Pump]] | Provide water/sugar+water/liquids. Can flush delivery. |
 | [[Device: TTL]] | Sends TTL signals via Arduino |
 | Your device | See [[Create your own MiceCraft device]] section |
+
+## Software included in MiceCraft
+
 
 
 ## Extends with your device
