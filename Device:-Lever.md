@@ -18,6 +18,9 @@ The lever is a device that the animals can press, with a LED on it.
 
 ## Blueprints:
 
+> [:NOTE]
+> Will be released on publication
+
 # Example:
 
 In this example, we create a lever, and we listen to its events.
