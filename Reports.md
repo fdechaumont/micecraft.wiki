@@ -1,4 +1,4 @@
-Reports let you create website with results in a few lines.
+The Reports API let you create website with results in a few lines.
 
 Example of a large report can be found [here](https://micecraft.org/reporting-demo/exp_collaboration-015-merged.html).
 
@@ -137,6 +137,6 @@ Useful to show status messages
 
 result:
 
-<img width="1328" height="239" alt="image" src="https://github.com/user-attachments/assets/fc77cdd1-62d7-4a7b-9751-6562fd3e923a" />
+<img alt="image" src="https://github.com/user-attachments/assets/fc77cdd1-62d7-4a7b-9751-6562fd3e923a" />
 
 
