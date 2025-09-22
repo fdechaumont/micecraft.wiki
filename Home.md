@@ -43,6 +43,11 @@ Here is the list of devices supported by MiceCraft:
 MiceCraft handles everything you don't want to deal with like the Gates, the alarms (...). Now you want to plug you super-specific device from your lab into MiceCraft so that everythings runs together. That's quite simple ! Look at the [[Create your own MiceCraft device]] section.
 Then, if you want to advertise you MiceCraft device and make it popular, I will be happy to add it in the list.
 
+# Experiment examples
+
+- exp1
+- exp2
+
 # Setting up an experiment
 
 ## Creating your protocol
