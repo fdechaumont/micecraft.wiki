@@ -12,8 +12,8 @@ Here is the list of devices supported by MiceCraft:
 
 | Device name | Description |
 | --- | ---- |
-| [[Fed 3]] | The original Fed 3 device to deliver pellets with 2 nose pokes |
-| [[Lever]] | Lever press device |
+| [[Device: Fed 3]] | The original Fed 3 device to deliver pellets with 2 nose pokes |
+| [[Device: Lever]] | Lever press device |
 | [[Light]] | Simple lightning module with 3 leds |
 | [[Gate]] | Sorts the animals in the experiment. Allow access to animals to specific area, limit number of animals. |
 | [[Room Sensor]] | Reads temperature, humidity, light, shocks, noise level of the environment |
