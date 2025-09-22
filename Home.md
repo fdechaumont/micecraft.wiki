@@ -1,4 +1,8 @@
-MiceCraft 
+<img width="1247" height="690" alt="image" src="https://github.com/user-attachments/assets/40e5a14e-535a-41e1-919c-fda7d802e541" />
+
+An example of a MiceCraft experiment.
+* Top: schematic view of the experiment. In this interface you can watch the current location of mice, see current state of devices, use control to create manual actions, see live results.
+* Bottom view: 
 
 # The MiceCraft eco-system
 
@@ -6,6 +10,7 @@ The goal of MiceCraft is to provided everything you need to create, control, mon
 
 MiceCraft:
 * Create your experiment
+* Test it
 * Print it
 * Monitor
 * Control
