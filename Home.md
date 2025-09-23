@@ -13,6 +13,15 @@ MiceCraft first aim is to push forward animal study in an ethic way. MiceCraft i
 * MiceCraft protocols are coded in python. Hardware is open. Therefore replicating an experiment is really possible.
 * A lot of labs are dealing with all the hardware/software problems. MiceCraft is designed to respond to all basic tasks that a behaviorist would need by bringing software and hardware that is always needed, letting scientists focus on their own specific devices that they need to study.
 
+* Speed
+* Imagination
+* Fiber
+* Housing condition Home cage monitoring
+* Without punishment
+* Pahse Auto
+* Low Cost / disseminable
+
+
 MiceCraft is designed to ease the creation of experiments from the hardware and software side. Currently, 
 
 # The MiceCraft eco-system
