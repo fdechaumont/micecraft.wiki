@@ -12,10 +12,11 @@ MiceCraft first aim is to push forward animal study in an ethic way. MiceCraft i
 * MiceCraft display layer let you create screens showing live experiments running in any place: office, animal facility, boss' office, building hall so that everybody can see experiments running increasing transparency and discussions over protocols.
 * MiceCraft protocols are coded in python. Hardware is open. Therefore replicating an experiment is really possible.
 * A lot of labs are dealing with all the hardware/software problems. MiceCraft is designed to respond to all basic tasks that a behaviorist would need by bringing software and hardware that is always needed, letting scientists focus on their own specific devices that they need to study.
+* Get the maximum amount of data per experiment, making each animal tested meaningful in term of data.
 
-step  2
+MiceCraft also brings:
 
-* Speed
+* Speed & efficiency: 
 * Imagination
 * Fiber
 * Housing condition Home cage monitoring
@@ -38,7 +39,9 @@ MiceCraft:
 * Control
 * Analyse
 
-<img alt="image" src="https://github.com/user-attachments/assets/40e5a14e-535a-41e1-919c-fda7d802e541" />
+
+https://github.com/user-attachments/assets/996a2efa-cfd9-4ce0-a20c-057b2868a2fa
+
 
 An example of a MiceCraft experiment.
 * Top: schematic view of the experiment. In this interface you can watch the current location of mice, see current state of devices, use control to create manual actions, see live results.
