@@ -1,6 +1,12 @@
-# MiceCraft main idea is ethic, welfare, safety of animals.
+# MiceCraft main idea
 
-The goal of MiceCraft is to let researchers and animal facilities create rich behavior experiments that fits with the new needs of biology. 
+## Create a smart experiment, don't think about technical problems.
+
+The goal of MiceCraft is to let researchers and animal facilities create rich behavior experiments.
+
+* Scaling: Replicate
+
+## MiceCraft is ethic, welfare, safety of animals.
 
 MiceCraft first aim is to push forward animal study in an ethic way. MiceCraft is ethic because of those points:
 * MiceCraft provides devices that let animals live in group and get to their test voluntarily.
