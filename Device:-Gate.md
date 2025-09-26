@@ -6,9 +6,10 @@ In the example bellow, the 2 gates are used to grant an access from the living a
 
 ## General description
 
-gen desc here 
+
 
 <img width="201" height="202" alt="image" src="https://github.com/user-attachments/assets/32cc0104-81c9-4dba-a90b-fce0d58d7de2" />
+
 
 ## Gate commands:
 
