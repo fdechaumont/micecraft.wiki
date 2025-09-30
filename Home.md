@@ -1,10 +1,14 @@
-# MiceCraft main idea
-
-## Create a smart experiment, don't think about technical problems.
+# What is MiceCraft ?
 
 The goal of MiceCraft is to let researchers and animal facilities create rich behavior experiments.
 
-* Scaling: Replicate
+## for scientists:
+
+* MiceCraft is flexible: you create your own experiment, hardware and protocol, without concession.
+* You have full control of the running protocol.
+
+<img alt="image" src="https://github.com/user-attachments/assets/fec75e0b-2101-496c-8fff-c4c5a8aaa509" />
+
 
 ## MiceCraft is ethic, welfare, safety of animals.
 
@@ -28,7 +32,7 @@ MiceCraft also brings:
 * Housing condition Home cage monitoring
 * Without punishment
 * Phase Auto
-* Low Cost / disseminable
+* Low Cost / disseminable * Scaling: Replicate
 
 
 MiceCraft is designed to ease the creation of experiments from the hardware and software side. Currently, 
