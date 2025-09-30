@@ -80,6 +80,9 @@ Here is the list of devices supported by MiceCraft:
 | Alarm | [[Alarm]] | Manage device failure & recovery. Sends emails and provides visual display through [[Alarm: Visual display]]  |
 | Graphics | [[Alarm: Visual display]] | Graphics user interface for alarms  |
 | Results | [[MiniStats]] | Statistics dedicated to behavior analysis |
+| Results | [[LogAnalyser]] | Parse exeperiments log to produce results |
+| Report | [[LogAnalyser]] | Get the number of missed reading in gates |
+
 
 
 
