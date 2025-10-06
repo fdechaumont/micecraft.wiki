@@ -122,6 +122,14 @@ result:
 > [!NOTE]
 > The XLSX file is automatically generated
 
+> [!NOTE]
+> You can one or several downloadable content to any report:
+> ```python
+> report.setDownloadableContent( "my custom download" , myDataFrame ) # note that this function only support dataframe at the moment.
+> report.setDownloadableContent( "my other custom download" , myOtherDataFrame )
+> ```
+
+
 ### MiniCards
 
 Useful to show status messages
