@@ -1,7 +1,7 @@
 [Introduction](https://github.com/fdechaumont/micecraft/wiki)
 # Getting Started
 * [Create you own Micecraft device](https://github.com/fdechaumont/micecraft/wiki/Create-your-own-MiceCraft-device)
-* [Create an experiment]()
+* [Create an experiment](https://github.com/fdechaumont/micecraft/wiki/Create-an-experiment)
 # API
 * [Alarms](https://github.com/fdechaumont/micecraft/wiki/Alarms)
 * [ComManager](https://github.com/fdechaumont/micecraft/wiki/ComManager)
