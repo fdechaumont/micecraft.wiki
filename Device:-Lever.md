@@ -194,11 +194,16 @@ Note that until you connect a lever, you will see a red dot blinking on the comp
 
 # API
 
-* `lightOn(self)`
-* `lightOff(self)`
-* `light(self , on:bool, pinNumber=11, pwm=255 )`
+* `lightOn()`
+* `lightOff()`
+* `light(on:bool, pinNumber=11, pwm=255 )`
 * `isLightOn() -> bool`
-* `click(self) # Send click event`
+
+```python
+click()
+"""Send click event"""
+
+```
 
 
 
