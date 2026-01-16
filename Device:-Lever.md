@@ -195,10 +195,21 @@ Note that until you connect a lever, you will see a red dot blinking on the comp
 # API
 
 ```python
-def lightOn(self):
-def lightOff(self):
-def light(self , on:True, pinNumber=11, pwm=255 ):
-def click(self):
+lightOn(self)
+```
+```python
+lightOff(self)
+```
+```python
+light(self , on:True, pinNumber=11, pwm=255 )
+    """"
+```
+```python
+isLightOn() -> bool
+```
+```python
+click(self):
+```
 ```
 
 
