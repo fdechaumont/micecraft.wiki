@@ -192,4 +192,13 @@ Note that until you connect a lever, you will see a red dot blinking on the comp
 <img width="402" height="432" alt="image" src="https://github.com/user-attachments/assets/95b4b2ab-26a6-41bf-bc22-3adf3f389cde" />
 
 
+# API
+
+```python
+def lightOn(self):
+def lightOff(self):
+def light(self , on:True, pinNumber=11, pwm=255 ):
+def click(self):
+```
+
 
