@@ -18,11 +18,9 @@ When an animal (or user) touches the screen, the TouchScreen fires a [DeviceEven
 * Grid-based image
     * exact string: "symbol touched" + _data_
     * _data_: (image_name, image_id, grid_x, grid_y, touch_x, touch_y)
-
 * XY-based image
     * exact string: "symbol xy touched" + _data_
     * _data_: (image_name, image_id, image_center_x, image_center_y, touch_x, touch_y)
-
 * Device Error
     * exact string: "traceback"
 
