@@ -21,8 +21,14 @@ When an animal (or user) touches the screen, the TouchScreen fires a [DeviceEven
 * XY-based image
     * exact string: "symbol xy touched" + _data_
     * _data_: (image_name, image_id, image_center_x, image_center_y, touch_x, touch_y)
+* Missed touch
+    * exact string: "missed" + _data_
+    * _data_: (touch_x, touch_y)
 * Device Error
     * exact string: "traceback"
+
+Where _image_id_ is the id of the image in the device memory, _grid_x_ and _grid_y_ are the grid coordinates of the image, _image_center_x_ and _image_center_y_ are the coordinates of the center of the image touched, and _touch_x_ and _touch_y_ are the coordinates of the touch.
+
 
 ## Image Configuration
 * Grid-based image
