@@ -70,7 +70,7 @@ from micecraft.devices.touchscreen.TouchScreen import TouchScreen
 
 # 1. Define a listener for touch events
 def my_listener(event: DeviceEvent) -> None:
-    if "symbol touched" in event.description:
+    if "symbol xy touched" in event.description:
         img_name, img_id, center_x, center_y, touch_x, touch_y = event.data
         name_info = f"Touched {img_name} image ID: {img_id}"
         center_info = f"Image center: ({center_x}, {center_y})"
