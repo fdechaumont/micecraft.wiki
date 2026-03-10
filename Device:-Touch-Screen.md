@@ -13,7 +13,7 @@ The touchscreen is a device that can display anything and handle touch events by
 - [ ] Auto-Reconnect
 
 ## Events Handling
-When an animal (or user) touches the screen, the TouchScreen fires a DeviceEvent[^1]. The event.description string indicates the type of touch:
+When an animal (or user) touches the screen, the TouchScreen fires a [DeviceEvent](https://github.com/fdechaumont/micecraft/blob/main/src/micecraft/soft/device_event/DeviceEvent.py). The event.description string indicates the type of touch:
 
 * Grid-based image
     * exact string: "symbol touched" + _data_
@@ -60,30 +60,30 @@ In this example, we create a touchscreen, and we listen to its events.
 > You need to check the COM port where the device is connected.
 
 ```python
+from micecraft.soft.device_event.DeviceEvent import DeviceEvent
 from micecraft.devices.touchscreen.TouchScreen import TouchScreen
+
+
+# 1. Define a listener for touch events
+def my_listener(event: DeviceEvent) -> None:
+    if "symbol touched" in event.description:
+        img_name, img_id, center_x, center_y, touch_x, touch_y = event.data
+        name_info = f"Touched {img_name} image ID: {img_id}"
+        center_info = f"Image center: ({center_x}, {center_y})"
+        touch_info = f"Touch point: ({touch_x}, {touch_y})"
+        print(f"{name_info}, {center_info}, {touch_info}")
 
 
 if __name__ == "__main__":
 
-    # 1. Initialize the TouchScreen
+    # 2. Initialize the TouchScreen and add the listener
     ts = TouchScreen(comPort="COM39")
-
-    # 2. Define a listener for touch events
-    def my_listener(event):
-        if "symbol touched" in event.description:
-            img_name, img_id, center_x, center_y, touch_x, touch_y = event.data
-            name_info = f"Touched {img_name} image ID: {img_id}"
-            center_info = f"Image center: ({center_x}, {center_y})"
-            touch_info = f"Touch point: ({touch_x}, {touch_y})"
-            print(f"{name_info}, {center_info}, {touch_info}")
-
-    # 3. Add the listener to the created TouchScreen
     ts.addDeviceListener(my_listener)
 
-    # 5. Clear screen
+    # 3. Clear screen
     ts.clear()
 
-    # 6. Display images on left and right
+    # 4. Display images on left and right
     center_x = 1920 / 2
     center_y = 750
     half_size = 400
@@ -106,7 +106,7 @@ if __name__ == "__main__":
         scale=1,
     )
 
-    # 7. Shutdown the TouchScreen after testing
+    # 5. Shutdown the TouchScreen after testing
     input("Press enter to stop the test")
     ts.shutdown()
 
@@ -126,10 +126,6 @@ addDeviceListener(listener): Registers a callback function that receives DeviceE
 
 > [!TIP]
 > If the TouchScreen display red lines on the screen, they are calibrations lines. To remove them, use the showCalibration method with _False_ as input.
-
-# Requirements
-Hardware: Serial device (e.g., Raspberry Pi UART or Prolific PL2303GC USB-to-Serial).
-Baudrate: 115,200 (handled automatically by ComManager).
 
 ### Standalone example code
 To run a an example of the TouchScreen, you need to setup it in a standalone QT app. Full code here:
@@ -246,6 +242,3 @@ Note that until you connect a touchscreen, you will see a red dot blinking on th
 
 ** TODO: SCREENSHOT **
 
-
-
-[^1]: [DeviceEvent](https://github.com/fdechaumont/micecraft/wiki/DeviceEvent)
