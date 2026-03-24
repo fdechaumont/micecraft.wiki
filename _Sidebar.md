@@ -12,3 +12,8 @@
 * [Gate](https://github.com/fdechaumont/micecraft/wiki/Device:-Gate)
 * [Lever](https://github.com/fdechaumont/micecraft/wiki/Device:-Lever)
 * [Touch Screen](https://github.com/fdechaumont/micecraft/wiki/Device:-Touch-Screen)
+## Examples
+### Visual Discrimination
+* [Description]()
+* [Experiment](https://github.com/fdechaumont/micecraft/wiki/Examples:-Touch-Screen-‐-experiment)
+* [Visual Interface]()
