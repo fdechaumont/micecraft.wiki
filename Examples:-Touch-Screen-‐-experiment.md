@@ -96,12 +96,9 @@ Now, you have a control over a lot of parameters and can modify this example to 
 
 ```python
 """
-This code defines a touchscreen experiment for mice, where they are trained to
-discriminate between two images displayed on a touchscreen. The experiment is
-structured in phases, with specific criteria for progression. The code includes
-classes for managing the experiment parameters, mouse data, and the experiment
-itself, as well as methods for handling hardware interactions and recording
-trial outcomes.
+This code defines a visual discrimination experiment for mice, where they are
+trained to discriminate between two images displayed on a touchscreen.
+Use it as an example or a template to create your own MiceCraft experiment.
 """
 
 from typing import Any, Callable, Literal
@@ -775,11 +772,14 @@ class Room:
         waterpump: WaterPump,
     ):
         """Initialise a room with its name and devices."""
-        for room in Room.ALL:
-            if room.name == name:
-                raise ValueError(f"Room name '{name}' already exists.")
 
-        self.name: str = name.replace("-", "_")
+        # check room name unicity
+        correct_name = name.replace("-", "_")
+        for room in Room.ALL:
+            if room.name == correct_name:
+                raise ValueError(f"Room name '{correct_name}' already exists.")
+
+        self.name: str = correct_name
         """Name of the room, used for display and identification. Must be
         unique among all rooms."""
 
@@ -802,11 +802,11 @@ class Room:
         """List of currently running timers."""
 
         self.gate: Gate = gate
-        self.gate.name = self.name + "-" + self.gate.name
+        self.gate.name = self.name + "-" + self.gate.name.replace("-", "_")
         self.ts: TouchScreen = touchscreen
-        self.ts.name = self.name + "-" + self.ts.name
+        self.ts.name = self.name + "-" + self.ts.name.replace("-", "_")
         self.wp: WaterPump = waterpump
-        self.wp.name = self.name + "-" + self.wp.name
+        self.wp.name = self.name + "-" + self.wp.name.replace("-", "_")
 
         Room.ALL.append(self)
 
@@ -903,7 +903,7 @@ class Room:
 
                 if self.video_recorder:
                     self.video_recorder(self.animal_in, True)
-                self.set_success_state(1)
+                self.set_state_success(1)
                 self.animal_in.add_trial(True)
                 self.expe_data_saver()
 
@@ -922,7 +922,7 @@ class Room:
 
                 if self.video_recorder:
                     self.video_recorder(self.animal_in, False)
-                self.set_fail_state(10)
+                self.set_state_fail(10)
                 self.animal_in.add_trial(False)
                 self.expe_data_saver()
 
@@ -936,7 +936,7 @@ class Room:
         if "reward picked" in event.description:
             if self.wp.rewardDelivered and self.wp.rewardPicked:
                 self.animal_in.add_picked_reward(True)
-                self.set_trial_state()
+                self.set_state_trial()
             else:
                 self.animal_in.add_picked_reward(False)
 
@@ -1055,7 +1055,7 @@ class Room:
             f"img_touch {img_name} "
         )
 
-    def clear_state(self, flush_duration: int = 0):
+    def state_clear(self, flush_duration: int = 0):
         """Clear the actual state of the room, in order to prepare the
         next one.
         - disable actions
@@ -1071,11 +1071,11 @@ class Room:
             self.wp.flush(255, flush_duration)
             logging.info(f"[reward_flushing] room {str(self)}")
 
-    def set_initial_state(self, animal: Animal):
+    def set_state_initial(self, animal: Animal):
         """Set room in INITIAL state. Called by *gate_listener* when an animal
         enters the room."""
         self.cancel_all_timers()
-        self.clear_state()
+        self.state_clear()
 
         self.animal_in = animal
 
@@ -1085,13 +1085,13 @@ class Room:
             f"animal {self.animal_in.rfid} "
         )
         logging.info(f"[room_state] room {str(self)} state INITIAL")
-        self.set_trial_state()
+        self.set_state_trial()
 
-    def set_exit_state(self):
+    def set_state_exit(self):
         """Set room in EXIT state. Called by *gate_listener* when an animal
         exits the room."""
         self.cancel_all_timers()
-        self.clear_state(500)
+        self.state_clear(500)
         logging.info(f"[room_state] room {str(self)} state EXIT")
 
         if self.animal_in is None:
@@ -1108,10 +1108,10 @@ class Room:
         self.animal_in = None
         self.init_hardware(display_log=False)  # unplugged management
 
-    def set_success_state(self, reward_size: int):
+    def set_state_success(self, reward_size: int):
         """Set room in SUCCESS state."""
         self.cancel_all_timers()
-        self.clear_state()
+        self.state_clear()
         self.wp.deliverDrop(reward_size)
         self.wp.lightOn(30)
         logging.info(
@@ -1119,14 +1119,14 @@ class Room:
         )
         logging.info(f"[room_state] room {str(self)} state SUCCESS")
 
-    def set_fail_state(self, wait_time: int):
+    def set_state_fail(self, wait_time: int):
         """Set room in FAIL state."""
         self.cancel_all_timers()
-        self.clear_state(1000)
-        self.start_timer(wait_time, self.set_trial_state)
+        self.state_clear(1000)
+        self.start_timer(wait_time, self.set_state_trial)
         logging.info(f"[room_state] room {str(self)} state FAIL")
 
-    def set_trial_state(self):
+    def set_state_trial(self):
         """Grab the phase of animal. Update room depending on animal phase
         (basically the state where the mouse have a trial set up).
         """
@@ -1136,7 +1136,7 @@ class Room:
             self.check_in_warning("tried to set room in trial state")
             return
 
-        self.clear_state()
+        self.state_clear()
 
         self.ts_random_display(self.animal_in.get_correct_image())
         self.action_enabled = True
@@ -1144,7 +1144,7 @@ class Room:
         logging.info(f"[room_state] room {str(self)} state TRIAL")
 
 
-class TouchScreenExperiment:
+class VisualDiscriminationExample:
     """Class that handle the whole touchscreen experiment."""
 
     def __init__(self):
@@ -1171,13 +1171,12 @@ class TouchScreenExperiment:
 
         # Room creation
         # ----------------
-        wp_alpha = WaterPump(comPort="COM22", name="WaterPump")
+        wp_alpha = WaterPump(comPort="COM22")
         ts_alpha = TouchScreen(comPort="COM20")
         gate_alpha = Gate(
             COM_Servo="COM36",
             COM_Arduino="COM30",
             COM_RFID="COM27",
-            name="gate",
             weightFactor=0.6,  # type: ignore
             mouseAverageWeight=25,
         )
@@ -1195,6 +1194,15 @@ class TouchScreenExperiment:
         # ----------------
         self.experiment_ts_images = [TSImage.PLANE, TSImage.FLOWER]
         """List of images that must be attributed to the animals."""
+
+        # Global devices
+        # ----------------
+        self.camRecorder = CameraRecorder(
+            deviceNumber=0, bufferDurationS=50, showStream=True
+        )  # camera recorder for saving videos
+        self.roomSensorDigest = RoomSensorDigest(
+            comPort="COM25", delayS=5 * 60
+        )  # room sensors (get data every 5 minutes)
 
         # ================ EXPERIMENT ================
 
@@ -1238,15 +1246,6 @@ class TouchScreenExperiment:
             logging.info(
                 f"[animals_loading] rfid {animal.rfid} phase {animal.phase} ts_image {animal.ts_image}"
             )
-
-        # Global devices
-        # ----------------
-        self.camRecorder = CameraRecorder(
-            deviceNumber=0, bufferDurationS=50, showStream=True
-        )  # camera recorder for saving videos
-        self.roomSensorDigest = RoomSensorDigest(
-            comPort="COM25", delayS=5 * 60
-        )  # room sensors (get data every 5 minutes)
 
         # Rooms
         # ----------------
@@ -1348,7 +1347,7 @@ class TouchScreenExperiment:
         self.animals_saver.setData(data)
         self.animals_saver.save()
 
-    def register_RFID(self, rfid: str | None):
+    def register_rfid(self, rfid: str | None):
         """Registered RFID if not already in animals."""
         if rfid is None:
             logging.info(f"[warning] [rfid_registration] rfid {rfid}")
@@ -1450,8 +1449,8 @@ class TouchScreenExperiment:
         if "allowed to cross" in event.description:
             if "TO SIDE B" in event.description:
                 read_rfid: str = event.data  # type: ignore
-                self.register_RFID(read_rfid)
-                room.set_initial_state(self.animals[read_rfid])
+                self.register_rfid(read_rfid)
+                room.set_state_initial(self.animals[read_rfid])
 
         # get animal corresponding to RFID in room, if exist
         if room.animal_in is None:
@@ -1467,7 +1466,7 @@ class TouchScreenExperiment:
         # Animal out
         # ----------------
         if "FREE TO GET TO SIDE A" in event.description:
-            room.set_exit_state()
+            room.set_state_exit()
             logging.info(
                 "[animal_progression] "
                 f"{' '.join(room.animal_in.progression_display)}"
@@ -1477,6 +1476,7 @@ class TouchScreenExperiment:
 if __name__ == "__main__":
 
     print("Starting experiment")
-    expe = TouchScreenExperiment()
+    expe = VisualDiscriminationExample()
     print("Done")
+
 ```
