@@ -14,6 +14,6 @@
 * [Touch Screen](https://github.com/fdechaumont/micecraft/wiki/Device:-Touch-Screen)
 ## Examples
 ### Visual Discrimination
-* [Description]()
+* [Description](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-description)
 * [Experiment](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-experiment)
 * [Interface](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-interface)
