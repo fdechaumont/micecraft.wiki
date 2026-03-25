@@ -1,7 +1,15 @@
 This document provides an explanation of the `example_touchscreen.py` script, which is designed to run a touchscreen-based discrimination task for mice.<br>
 The touch screen can display 2 images on its left and right sides. A **trial** is when task is given to the mouse with a correct image to touch on the touchscreen. When the mouse achieve the given trial (depending on the phase), sugar water is given to it as a reward. If the mouse fail the trial, the experiment will wait 10 seconds before giving another trial. Only one mouse is allowed in the test room at a time. The mouse can leave the test room at any time.
 
-This experiment is divided into 3 phases (the END phase is not part of the experiment). They are define during the initialisation of the `TouchScreenExperiment` class as follows:
+
+### How to setup and modify this example
+
+Parameters to change are located at the beginning of the `VisualDiscriminationExample.__init__` method, under this line:
+```python
+# ================ EXPERIMENT PARAMETERS ================
+```
+
+This experiment is divided into 3 phases (the END phase is not part of the experiment). They are define during the initialisation of the `VisualDiscriminationExample` class as follows:
 ```python
 # Phases creation
 # ----------------
@@ -11,10 +19,52 @@ Phase("REVERSAL", 3, Criteria(accuracy=(0.8, 100)), invert_image=True)
 Phase("END", 4, Criteria(), invert_image=True)
 ```
 
-During the BLACK_WHITE phase, the touch screen display a white screen and a black screen at random. The mouse must touch the white screen in order to get a reward. The mouse will proceed to the next phase when it has 90% accuracy over the last 30 trial.<br>
-During the FLOWER_PLANE phase, the touch screen display a plane and a flower at random. The mouse must touch the correct image _(e.g. PLANE)_ in order to get a reward (half must touch the other one instead). The mouse will proceed to the next phase when it has 80% accuracy over the last 100 trial.<br>
-During the REVERSAL phase, the touch screen display a plane and a flower at random. The mouse must touch the incorrect image _(e.g. FLOWER)_ in order to get a reward (the opposite of the FLOWER_PLANE phase). The mouse will proceed to the next phase when it has 80% accuracy over the last 100 trial.<br>
-The END phase is the same as the REVERSAL phase. It is needed in order to record the time taken by the mouse to complete the REVERSAL phase.
+- During the BLACK_WHITE phase, the touch screen display a white screen and a black screen at random. The mouse must touch the white screen in order to get a reward. The mouse will proceed to the next phase when it has 90% accuracy over the last 30 trial.<br>
+- During the FLOWER_PLANE phase, the touch screen display a plane and a flower at random. The mouse must touch the correct image _(e.g. PLANE)_ in order to get a reward (half must touch the other one instead). The mouse will proceed to the next phase when it has 80% accuracy over the last 100 trial.<br>
+- During the REVERSAL phase, the touch screen display a plane and a flower at random. The mouse must touch the incorrect image _(e.g. FLOWER)_ in order to get a reward (the opposite of the FLOWER_PLANE phase). The mouse will proceed to the next phase when it has 80% accuracy over the last 100 trial.<br>
+- The END phase is the same as the REVERSAL phase. It is needed in order to record the time taken by the mouse to complete the REVERSAL phase.
+
+This experiment only have one room but is design for multiple rooms if necessary. The rooms are instantiated during the initialisation of the `VisualDiscriminationExample` class as follows:
+```python
+# Room creation
+# ----------------
+wp_alpha = WaterPump(comPort="COM22")
+ts_alpha = TouchScreen(comPort="COM20")
+gate_alpha = Gate(
+    COM_Servo="COM36",
+    COM_Arduino="COM30",
+    COM_RFID="COM27",
+    name="gate",
+    weightFactor=0.6,  # type: ignore
+    mouseAverageWeight=25,
+)
+Room(
+    name="room_A",
+    expe_data_saver=self.save_animals_data,
+    video_recorder=self.record_video,
+    gate=gate_alpha,
+    touchscreen=ts_alpha,
+    waterpump=wp_alpha,
+)
+```
+
+This room creation step is important because it is here where you define which COM Port is linked to which devices. There is also the COM Port of the room sensor device in `# Global devices` to define.
+
+> [!NOTE]
+> When a room is instantiated, all its device will have the room name in their name like _roomname-devicename_ (e.g. "room_A-TouchScreen"). The "-" (6 key) is unique in the device name and can be use to separate room name from device name. Can be useful in the code, especially for listener function.
+
+The images displayed on the touchscreen can be define when creating a Phase (to force an image for a phase for all mice) or during the initialisation of the `VisualDiscriminationExample` class:
+```python
+# Images choice
+# ----------------
+self.experiment_ts_images = [TSImage.PLANE, TSImage.FLOWER]
+"""List of images that must be attributed to the animals."""
+```
+
+Images here are the ones that will be given to mouse randomly when the experiment read their RFID tag for the first time. For this experiment, a mouse can have either the FLOWER image or the PLANE image. The code image attribution is balanced and random, so that all images are attributed and no image is given more than the other (if the number of animals is a multiple of the number of images in the list, of course). To see the attribution method, look inside the `register_rfid` method of `VisualDiscriminationExample`.
+
+
+Now, you have a control over a lot of parameters and can modify this example to suits your experiment expectations. If you want more tuning, especially over the room _states_ and their logic, you can modify the appropriate methods in the `Room` class, they all start by `set_state_` following by the state name. Be careful to have an INITIAL state and an EXIT state for the gate logic and to simplify your logs parsing analysis.
 
 
 ### Experiment logic
@@ -42,13 +92,6 @@ The END phase is the same as the REVERSAL phase. It is needed in order to record
 *   **`Criteria`**: This class specifies the conditions for completing a phase. These conditions can include a minimum number of trials, a minimum number of rewards, or achieving a certain accuracy over a set number of recent trials.
 
 *   **`TSImage`**: An enumeration (`Enum`) that defines the different images that can be displayed on the touchscreen. It provides a convenient way to manage and reference the images used in the experiment.
-
-
-### How to modify this experiment
-
-Parameters to change are located at the beginning of the `TouchScreenExperiment.__init__` method:
-
-TODO
 
 
 ```python
