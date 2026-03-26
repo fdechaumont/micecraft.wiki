@@ -3,7 +3,7 @@ Here we present an example of a Visual Discrimination task. We provide provide a
 All codes are divided into 3 parts:
 - the experiment and control of the MiceCraft devices ([_Visual Discrimination ‐ experiment_](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-experiment))
 - the visual interface used to follow the experiment results and interact with it if necessary ([_Visual Discrimination ‐ interface_](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-interface))
-- the data analysis to convert logs produce by the experiment into python dataframe, csv files and graphs ([_Visual Discrimination ‐ analysis_](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-interface))
+- the data analysis to convert logs produce by the experiment into python dataframe, csv files and graphs ([_Visual Discrimination ‐ analysis_](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-analysis))
 
 This experiment is designed to assess visual discrimination and cognitive flexibility in mice using a touchscreen-based task. The experiment consists of several phases, each with specific rules and performance criteria:
 
