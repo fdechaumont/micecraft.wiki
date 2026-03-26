@@ -36,10 +36,7 @@ When in the test room, the logic of the task is represented by the room _states_
     - _Purpose_: The EXIT state is set when an animal leaves the room, ensuring a clean transition and data integrity.
     - _Description_: Turn off all devices, flush any remaining rewards, cancel all timers, check for phase completion by the mouse, save experiment data, remove mouse from the room, logs the state change and then logs the session end. For unplugged device reconnection, a hardware initialisation is made at the end of this phase but not logged.
 
-
 <br>
 <p align="center">
-<img width="800" alt="phases_example" src="https://github.com/user-attachments/assets/1d609ad0-5ec7-4a05-ba06-64c5a80e8444" />
-<br>
 <img width="800" alt="room_states_example" src="https://github.com/user-attachments/assets/fa0ce765-5fba-47a3-bab0-429d149800fc" />
 </p>
