@@ -19,11 +19,6 @@ Phase("REVERSAL", 3, Criteria(accuracy=(0.8, 100)), invert_image=True)
 Phase("END", 4, Criteria(), invert_image=True)
 ```
 
-- During the BLACK_WHITE phase, the touch screen display a white screen and a black screen at random. The mouse must touch the white screen in order to get a reward. The mouse will proceed to the next phase when it has 90% accuracy over the last 30 trial.<br>
-- During the FLOWER_PLANE phase, the touch screen display a plane and a flower at random. The mouse must touch the correct image _(e.g. PLANE)_ in order to get a reward (half must touch the other one instead). The mouse will proceed to the next phase when it has 80% accuracy over the last 100 trial.<br>
-- During the REVERSAL phase, the touch screen display a plane and a flower at random. The mouse must touch the incorrect image _(e.g. FLOWER)_ in order to get a reward (the opposite of the FLOWER_PLANE phase). The mouse will proceed to the next phase when it has 80% accuracy over the last 100 trial.<br>
-- The END phase is the same as the REVERSAL phase. It is needed in order to record the time taken by the mouse to complete the REVERSAL phase.
-
 This experiment only have one room but is design for multiple rooms if necessary. The rooms are instantiated during the initialisation of the `VisualDiscriminationExample` class as follows:
 ```python
 # Room creation
