@@ -17,3 +17,4 @@
 * [Description](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-description)
 * [Experiment](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-experiment)
 * [Interface](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-interface)
+* [Analysis](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-analysis)
