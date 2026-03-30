@@ -14,7 +14,7 @@ This experiment is designed to assess visual discrimination and cognitive flexib
 
 <br>
 <p align="center">
-<img width="800" alt="phases_example" src="https://github.com/user-attachments/assets/93260a71-a114-450f-9060-a082752c1948" />
+<img width="800" alt="phases_example" src="https://github.com/user-attachments/assets/92abbabb-0576-4ca1-bddb-fd560903806b" />
 <br>
 </p>
 
