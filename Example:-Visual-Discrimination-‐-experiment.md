@@ -1,5 +1,5 @@
 The code given below run a touchscreen-based discrimination task for mice.<br>
-It can work as it is, but no visual interface to follow the experiment will be provided to the user. If the logs is sufficient for you, run this code alone. If you prefer to get the visual interface along the experiment, you need this code but you need to run the code of the visual interface HERE (it will automatically start the experiment by calling the `VisualDiscriminationExample` class).
+It can work as it is, but no visual interface to follow the experiment will be provided to the user. If the logs is sufficient for you, run this code alone. If you prefer to get the visual interface along the experiment, you need this code but you need to run the code of the [visual interface](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-interface) (it will automatically start the experiment by calling the `VisualDiscriminationExample` class).
 
 ### Context for the code
 
