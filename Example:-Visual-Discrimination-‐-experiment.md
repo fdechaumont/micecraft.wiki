@@ -1,4 +1,8 @@
-This document provides an explanation of the `example_touchscreen.py` script, which is designed to run a touchscreen-based discrimination task for mice.<br>
+The code given below run a touchscreen-based discrimination task for mice.<br>
+It can work as it is, but no visual interface to follow the experiment will be provided to the user. If the logs is sufficient for you, run this code alone. If you prefer to get the visual interface along the experiment, you need this code but you need to run the code of the visual interface HERE (it will automatically start the experiment by calling the `VisualDiscriminationExample` class).
+
+### Context for the code
+
 The touch screen can display 2 images on its left and right sides. A **trial** is when task is given to the mouse with a correct image to touch on the touchscreen. When the mouse achieve the given trial (depending on the phase), sugar water is given to it as a reward. If the mouse fail the trial, the experiment will wait 10 seconds before giving another trial. Only one mouse is allowed in the test room at a time. The mouse can leave the test room at any time.
 
 
