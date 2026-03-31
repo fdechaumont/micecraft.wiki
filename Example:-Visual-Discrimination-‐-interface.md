@@ -1,3 +1,6 @@
+This code creates a visual interface for the experiment and call the `VisualDiscriminationExample` class from the experiment logic. This is the code you need to start in order to get the visual interface and the running experiment.
+
+
 ```python
 """
 This code defines the visual application of a visual discrimination experiment
