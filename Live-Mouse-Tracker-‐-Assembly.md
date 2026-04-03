@@ -2,10 +2,12 @@
 
 Live Mouse Tracker (LMT) is an open-source system for tracking mice using RFID technology and image processing. This cheat sheet provides a concise guide for installing and setting up LMT on a Windows 11 system.
 
+> [!TIP]
 > **Official Website**  
 > [Live Mouse Tracker](https://micecraft.org/lmt/)  
 > _download files, find documentation and updates_
 
+> [!TIP]
 > **Discord server**  
 > [Join Discord channel](https://discord.gg/zWDHNf9eHM)  
 > _LMT community, fast support and troubleshooting_
@@ -15,7 +17,7 @@ Live Mouse Tracker (LMT) is an open-source system for tracking mice using RFID t
 - workspace of 50 x 90 cm (without computer or monitor)
 - Windows 10 or later (64-bit)
 - 2 USB 3.0 ports (LMT floor, camera)
-- LMT assembly (camera structure, walls, floor)
+- LMT structure (camera support, walls, floor)
 - Optional: +1 USB port for room sensors
 
 # System assembly
@@ -43,7 +45,8 @@ When assembling, make sure to center the screw in the slit as shown in the two p
 The camera is held in place by two clamps, which allow for easy and precise handling, an essential feature during the calibration process.  
 Their placement must not interfere with the camera's vertical alignment and should have minimal impact on its orientation. Make sure to align the camera lens with the center of the structure (as shown in the pictures) to save time during the calibration step. A zip tie (also known as ryzlan or serflex) is added as a safety measure to prevent the camera from falling if the clamps fail.
 
-<span style="color:red">**IMPORTANT:**</span> the support of the camera (where you place the clamps) must be directed towards the front side of the LMT base (the side where cables go out and with the opening to access antennas).
+> [!IMPORTANT]
+> The support of the camera (where you place the clamps) must be directed towards the front side of the LMT base (the side where cables go out and with the opening to access antennas).
 
 <img height="250" src="https://github.com/user-attachments/assets/d52bc2fc-5ecf-406d-8539-856c1cd5c820" />
 <img height="250" src="https://github.com/user-attachments/assets/05c321dd-f82e-4ed1-a2a4-8185ba0347f9" />
@@ -70,15 +73,16 @@ Install Java 8 (64-bit) using [Java's website](https://www.java.com/fr/download)
 
 Download the latest version of LMT from the official website (or use this [download link](https://micecraft.org/lmt/download/Live%20Mouse%20Tracker%20-%20version%20Summer%202025%20-%20build%201265.zip)). Unzip the folder to the desired directory.
 
-## ~~Antennas~~ <span style="color:red">-- _**SKIP**_</span>
+## Antennas - _**MUST BE SKIPPED**_
 
-<div align="center"><span style="color:red"><em>→ Antennas are now already configured</em></span></div>
+> [!IMPORTANT]
+> Antennas are usually already configured, so you must skip this step to avoid errors.
 
-<span style="color:gray">Ensure the LMT floor is connected to the computer. Go in **Device Manager** (in french: _Gestionnaire de périphériques_). All 16 antennas should appear as `FT232R USB UART` or `USB Port COM`. All necessary drivers are installed automatically. Wait until all antennas are listed as `USB Serial Port (COM …)` in the _Ports COM_ section.  
+Ensure the LMT floor is connected to the computer. Go in **Device Manager** (in french: _Gestionnaire de périphériques_). All 16 antennas should appear as `FT232R USB UART` or `USB Port COM`. All necessary drivers are installed automatically. Wait until all antennas are listed as `USB Serial Port (COM …)` in the _Ports COM_ section.  
 Turn off all antennas, then turn them on one by one. Rename them sequentially to the correct COM ports (from 30 to 45).  
 Start LMT using `Live Mouse Tracker.bat` (you can also use `icy.exe`, but this is not recommended).  
 In the software, go to `Live Mouse Tracker >> LiveMouseTracker >> Antenna Setup`.  
-Click on **Set antenna serial number**, then **Read antenna serial number**. Repeat until all antennas are correctly configured. When clicking on **LiveMouseTrackerCalibration**, the numbers after "tuned to ..." must be strictly positive. If any number is zero, the antenna may be unsoldered or have other hardware issues.</span>
+Click on **Set antenna serial number**, then **Read antenna serial number**. Repeat until all antennas are correctly configured. When clicking on **LiveMouseTrackerCalibration**, the numbers after "tuned to ..." must be strictly positive. If any number is zero, the antenna may be unsoldered or have other hardware issues.
 
 # Final adjustments
 
@@ -97,16 +101,17 @@ For a proper image, a piece of tape must be placed on the camera to hide one of 
 ### LMT configuration
 In the Live Mouse Tracker folder (the one you previously downloaded), open the lmt folder. Inside, there are some `.xml` files. The file `lmt-config.xml` is the configuration used by the software. It must be replaced according to the experiment.
 
-<span style="color:gray">As an example, for a classical mice experiment, do the following steps:
+As an example, for a classical mice experiment, do the following steps:
 
 1. delete `lmt-config.xml`
 2. duplicate `lmt-config - block 50x50 with walls.xml`
-3. rename the copy into `lmt-config.xml`</span>
+3. rename the copy into `lmt-config.xml`
 
-### Room sensors _-- can be skipped_
+### Room sensors - _can be skipped_
 To set up the room sensors, connect the device to the computer. In Windows **Device Manager** (in french: _Gestionnaire de périphériques_), rename to COM port **29** the corresponding device in the Ports COM section. Now, when LMT is on, all room sensor values must appear on the screen.
 
-<span style="color:gray">_Note: if you do not set up the room sensor device, LMT will still work perfectly._</span>
+> [!NOTE]
+> If you do not set up the room sensor device, LMT will still work perfectly.
 
 # Congratulations
 LMT is now functional! To start an experiment, go to `Live Mouse Tracker >> LiveMouseTracker >> Start Live !`.
@@ -121,12 +126,11 @@ LMT generates a SQLite database file for each experiment. This file contains all
 LMT generates background images such as video recordings of the experiment. These videos are stored in MP4 format in the same directory as the SQLite database files. They can be viewed using any media player that supports MP4 format, such as VLC Media Player or Windows Media Player.
 
 ### Data analysis
-For a generic analysis of the LMT database, you can use the [LMT-EYE application](https://github.com/xmousset/lmt-analysis) (Explore Your Experiment) that provides a graphical interface for visualizing and analyzing the data. It can be downloaded from the official LMT website. For more advanced users, custom analysis can be performed using programming languages such as Python. You can ask on the LMT Discord channel for help with data analysis and to share your scripts with the community.
+For a generic analysis of the LMT database, you can use the Live Mouse Tracker - Explore Your Experiment application [LMT-EYE](https://github.com/xmousset/lmt-analysis) that provides a graphical interface for visualizing and analyzing the data. Many other tools to analyse your LMT data have been developped by users, you can find some on the LMT official website. For more advanced users, custom analysis can be performed using programming languages such as Python. You can ask on the LMT Discord channel for help with data analysis and to share your scripts with the community.
 
 # Relevant links
 - [LMT official website](https://micecraft.org/lmt/)
 - [LMT Discord channel](https://discord.gg/zWDHNf9eHM)
-- [LMT assembly instructions](https://www.biorxiv.org/content/biorxiv/suppl/2018/06/14/345132.DC1/345132-1.pdf)
 - [Java download page](https://www.java.com/fr/download)
 - [DB Browser](https://sqlitebrowser.org/dl/)
 - [LMT-EYE application](https://github.com/xmousset/lmt-analysis)
