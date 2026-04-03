@@ -16,7 +16,7 @@
 * [Touch Screen](https://github.com/fdechaumont/micecraft/wiki/Device:-Touch-Screen)
 
 ## Installation
-* [Live Mouse Tracker]()
+* [LMT Assembly]()
 
 ## Examples
 * [Visual Discrimination](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-description)
