@@ -5,9 +5,8 @@ Live Mouse Tracker (LMT) is an open-source system for tracking mice using RFID t
 > [!TIP]
 > **Official Website**  
 > [Live Mouse Tracker](https://micecraft.org/lmt/)  
-> _download files, find documentation and updates_
-
-> [!TIP]
+> _download files, find documentation and updates_  
+>   
 > **Discord server**  
 > [Join Discord channel](https://discord.gg/zWDHNf9eHM)  
 > _LMT community, fast support and troubleshooting_
