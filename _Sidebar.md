@@ -16,7 +16,7 @@
 * [Touch Screen](https://github.com/fdechaumont/micecraft/wiki/Device:-Touch-Screen)
 
 ## Installation
-* [Visual Discrimination](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-description)
+* [Live Mouse Tracker]()
 
 ## Examples
 * [Visual Discrimination](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-description)
