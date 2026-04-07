@@ -190,6 +190,7 @@ SELECT DISTINCT NAME FROM EVENT ORDER BY NAME;
 
 **NAME of all EVENT in example dataset**
 | Centered rendering | Centered rendering | Centered rendering | Centered rendering |
+| :----------------: | :----------------: | :----------------: | :----------------: |
 | Approach | Approach contact | Approach rear | Behind |
 | Break contact | Center Zone | Contact | Detection |
 | Escape | Follow | FollowZone | Get away |
