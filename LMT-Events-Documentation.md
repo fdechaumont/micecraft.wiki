@@ -1,12 +1,12 @@
 # Live-processing events
+Those events are computed by the LMT software, not afterwards by a BuildEvent python code.
 
 ### **Stop**
-It is computed in LMT, not afterwards by a BuildEvent python code.
-```py
+```python
 f = current_frame
 speed[f] = pos.mass(f+3) - pos.mass(f-3)
 if speed[f] < 1:
-    # create event "Stop" at current frame
+    # create event "Stop" at frame *f*
 ```
 
 The speed at frame $f$ is calculated between frames $f-3$ and $f+3$ (if they exist), so over 6 frames intervals $= 0,2 thick s$.
