@@ -15,10 +15,10 @@
 * [Lever](https://github.com/fdechaumont/micecraft/wiki/Device:-Lever)
 * [Touch Screen](https://github.com/fdechaumont/micecraft/wiki/Device:-Touch-Screen)
 
-## Documentation
-* [LMT Assembly](https://github.com/fdechaumont/micecraft/wiki/Live-Mouse-Tracker-‐-Assembly)
-* [Events Description](https://github.com/fdechaumont/micecraft/wiki/LMT-Events-Description)
-* [SQLite DataBase](https://github.com/fdechaumont/micecraft/wiki/LMT-SQLite-DataBase-Documentation)
+## LMT Documentation
+* [Assembly Cheat Sheet](https://github.com/fdechaumont/micecraft/wiki/Live-Mouse-Tracker-‐-Assembly)
+* [Events](https://github.com/fdechaumont/micecraft/wiki/LMT-Events-Documentation)
+* [DataBase](https://github.com/fdechaumont/micecraft/wiki/LMT-SQLite-DataBase-Documentation)
 
 ## Examples
 * [Visual Discrimination](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-description)
