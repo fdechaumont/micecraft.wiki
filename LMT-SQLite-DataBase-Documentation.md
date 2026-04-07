@@ -11,7 +11,7 @@ This document is focused on the SQLite database created by a LMT experiment. It 
   - [RFIDEVENT](#rfidevent)
   - [sqlite\_sequence](#sqlite_sequence)
   - [Relationships Summary](#relationships-summary)
-- [Supplementary informations](#supplementary-informations)
+- [SQL queries examples](#sql-queries-examples)
   - [Count the number of a specific EVENT](#count-the-number-of-a-specific-event)
   - [Distinct EVENT NAME of example dataset](#distinct-event-name-of-example-dataset)
 
