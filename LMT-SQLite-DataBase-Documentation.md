@@ -191,7 +191,6 @@ SELECT DISTINCT NAME FROM EVENT ORDER BY NAME;
 **NAME of all EVENT in example dataset**
 
 | | | | |
-|---|---|---|---|
 | Approach | Approach contact | Approach rear | Behind |
 | Break contact | Center Zone | Contact | Detection |
 | Escape | Follow | FollowZone | Get away |
