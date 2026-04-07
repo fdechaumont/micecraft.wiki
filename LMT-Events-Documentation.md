@@ -11,11 +11,9 @@ To conclude, the _Stop_ event is triggered when the speed of the animal (calcula
 
 
 <details>
-
 <summary>Code example in Python</summary>
 
 ```python
-f = current_frame
 speed[f] = pos.mass(f+3) - pos.mass(f-3)
 if speed[f] < 1:
     # create event "Stop" at frame f
