@@ -1,5 +1,18 @@
 # Live-processing events
 
+### **Stop**
+It is computed in LMT, not afterwards by a BuildEvent python code.
+```py
+f = current_frame
+speed[f] = pos.mass(f+3) - pos.mass(f-3)
+if speed[f] < 1:
+    # create event "Stop" at current frame
+```
+
+The speed at frame $f$ is calculated between frames $f-3$ and $f+3$ (if they exist), so over 6 frames intervals $= 0,2 thick s$.
+A _Stop_ event is created for the frame $f$ if the calculated speed is less than $1 thick "px" / (6 "frames") = 5 "px" dot s^(-1)$.
+
+To conclude, the _Stop_ event is triggered when the speed of the animal (calculated over a 6-frame interval) is less than $v_"Stop"$: $ v_"Stop" = 1/6 "px" dot "frame"^(-1) approx 0.17 "px" dot "frame"^(-1) approx 5 "px" dot s^(-1) approx $ #TODO[conversion]
 
 # Post-processing events
 
