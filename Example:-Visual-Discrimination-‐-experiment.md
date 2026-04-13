@@ -34,7 +34,7 @@ gate_alpha = Gate(
     COM_Arduino="COM30",
     COM_RFID="COM27",
     name="gate",
-    weightFactor=0.6,  # type: ignore
+    weightFactor=0.6,
     mouseAverageWeight=25,
 )
 Room(
