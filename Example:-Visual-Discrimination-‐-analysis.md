@@ -1,35 +1,27 @@
-TODO
+Datas are stored in a log file. We parse every line of this file to recover our data and place it inside a csv file. In the experiment we log every information we need (and more) with a specific tag for an easy recovering. A tag is the first message between brackets and without space in a log line. The parsing consist to check the tag of every line and get information from it if needed. There is also the `[warning]` tag that is an additional tag placed before any other tag. It is used for various guard checks, debugging and for pointing errors.
 
-<body>
-<!--StartFragment-->
-init_hardware | gate init
--- | --
-init_room | touchscreen & waterpump init
-init_sensors | room sensor init
-warning | various guard checks (sometimes combined with sub-tags)
-check_in_failed | sub-tag of warning, no animal in room
-trial_result | touchscreen touch outcome (SUCCESS/FAIL)
-trial_outcome | animal trial recorded
-side_choosing | left/right side choice
-reward_picking | reward picked or not
-reward_delivery | reward delivered
-reward_flushing | reward flushed on clear
-phase_completion | animal completes a phase
-room_state | room state changes (CLEAR, INITIAL, EXIT, SUCCESS, FAIL, TRIAL)
-animal_in | animal enters room
-animal_out | animal exits room
-animal_progression | criteria progression on exit
-gate_listener | gate event processing
-gate_expected_weight | gate weight set
-touchscreen_display | images shown on touchscreen
-touchscreen_random_display | random side image display
-touch_simulation | simulated touchscreen event
-rfid_registration | new RFID registered
-ts_image_attribution | auto image assigned to animal
-user_ts_image_attribution | manual image assigned
-user_phase_attribution | manual phase assigned
-animals_loading | animals loaded from save
-animals_data_saving | animals data saved
+Here is the list of all tags used in this example experiment, and if a warning message of this tag exist.
 
-<!--EndFragment-->
-</body>
+| Tag | Description | Warning |
+|-----|-------------|:-------:|
+| init_hardware | gate, touchscreen & waterpump init |  |
+| init_sensors | sensor init |  |
+| trial_result | all information about trial result after animal touch the touchscreen |  |
+| reward_picking | when animal try to pick a reward, inform if there was a reward to pick or not |  |
+| reward_delivery | when delivering a reward |  |
+| reward_flushing | when flushing any reward |  |
+| phase_completion | animal completes a phase (when exiting the room) |  |
+| room_state | room state changes (INITIAL, EXIT, TRIAL, SUCCESS, FAIL) |  |
+| animal_in | when INITIAL state of a room is set | 🗸 |
+| animal_out | when EXIT state of a room is set |  |
+| animal_progression | display animal current progression (same as what is shown on the interface) |  |
+| gate_listener | when gate event received in gate_listener but no room was found | 🗸 |
+| gate_expected_weight | when gate weight set |  |
+| touchscreen_display | all information on images when they are displayed on the touchscreen (side, name and ID) |  |
+| touchscreen_random_display | give the image and its opposite that will be displayed on the touchscreen randomly |  |
+| touch_simulation | when user simulate touchscreen event through the interface |  |
+| rfid_registration | new RFID registered | 🗸 |
+| ts_image_attribution | correct touchscreen image assigned to animal (either during animal registration or by user) |  |
+| phase_attribution | phase attribution (only settable by user) |  |
+| animal_loading | when loading animal from json |  |
+| animal_saving | when saving animal in json |  |
