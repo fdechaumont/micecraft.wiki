@@ -2,6 +2,8 @@ Datas are stored in a log file. We parse every line of this file to recover our 
 
 Here is the list of all tags used in this example experiment, and if a warning message of this tag exist.
 
+### Experiment tags
+
 | Tag | Description | Warning |
 |-----|-------------|:-------:|
 | init_hardware | gate, touchscreen & waterpump init |  |
@@ -25,3 +27,8 @@ Here is the list of all tags used in this example experiment, and if a warning m
 | phase_attribution | phase attribution (only settable by user) |  |
 | animal_loading | when loading animal from json |  |
 | animal_saving | when saving animal in json |  |
+
+### Interface
+
+| user_action
+visual_room_binding
