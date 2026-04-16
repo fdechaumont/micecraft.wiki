@@ -28,7 +28,10 @@ Here is the list of all tags used in this example experiment, and if a warning m
 | animal_loading | when loading animal from json |  |
 | animal_saving | when saving animal in json |  |
 
+
 ### Interface
 
-| user_action
-visual_room_binding
+| Tag | Description | Warning |
+|-----|-------------|:-------:|
+| user_action | when user as made an action in the interface |  |
+| visual_room_binding | for debugging purpose if rooms are wrongly named in the interface | 🗸 |
