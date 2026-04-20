@@ -27,6 +27,7 @@ Here is the list of all tags used in this example experiment, and if a warning m
 | phase_attribution | phase attribution (only settable by user) |  |
 | animal_loading | when loading animal from json |  |
 | animal_saving | when saving animal in json |  |
+| video_recording | when recording a video (e.g. a trial) | 🗸 |
 
 
 ### Interface
