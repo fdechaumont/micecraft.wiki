@@ -17,7 +17,7 @@ Here is the list of all tags used in this example experiment, and if a warning m
 | animal_in | when INITIAL state of a room is set | 🗸 |
 | animal_out | when EXIT state of a room is set |  |
 | animal_progression | display animal current progression (same as what is shown on the interface) |  |
-| gate_listener | when gate event received in gate_listener but no room was found | 🗸 |
+| gate_listener | when gate event received in gate_listener but no room was found |  |
 | gate_expected_weight | when gate weight set |  |
 | touchscreen_display | all information on images when they are displayed on the touchscreen (side, name and ID) |  |
 | touchscreen_random_display | give the image and its opposite that will be displayed on the touchscreen randomly |  |
