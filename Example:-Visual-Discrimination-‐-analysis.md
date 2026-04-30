@@ -9,7 +9,8 @@ Here is the list of all tags used in this example experiment, and if a warning m
 | init_hardware | gate, touchscreen & waterpump init |  |
 | init_sensors | sensor init |  |
 | trial_result | all information about trial result after animal touch the touchscreen | 🗸 |
-| useless_touch | when animal touch the screen with no consequences |  |
+| useful_touch | when animal touch the screen with a consequence (e.g. trial answer) |  |
+| useless_touch | when animal touch the screen with no consequences (e.g. during success or fail state) |  |
 | reward_picking | when animal try to pick a reward, inform if there was a reward to pick or not |  |
 | reward_delivery | when delivering a reward |  |
 | reward_flushing | when flushing any reward |  |
