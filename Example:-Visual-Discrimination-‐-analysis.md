@@ -7,6 +7,7 @@ Here is the list of all tags used in this example experiment, and if a warning m
 | Tag | Description | Warning |
 |-----|-------------|:-------:|
 | init_hardware | gate, touchscreen & waterpump init |  |
+| all_rooms | list all rooms at the start of experiment (useful for data parsing) |  |
 | init_sensors | sensor init |  |
 | trial_result | all information about trial result after animal touch the touchscreen | 🗸 |
 | useful_touch | when animal touch the screen with a consequence (e.g. trial answer) |  |
