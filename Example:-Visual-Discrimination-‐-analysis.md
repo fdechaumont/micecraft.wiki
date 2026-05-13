@@ -12,7 +12,7 @@ Here is the list of all tags used in this example experiment, and if a warning m
 | trial_result | all information about trial result after animal touch the touchscreen | 🗸 |
 | useful_touch | when animal touch the screen with a consequence (e.g. trial answer) |  |
 | useless_touch | when animal touch the screen with no consequences (e.g. during success or fail state) |  |
-| reward_picking | when animal try to pick a reward, inform if there was a reward to pick or not |  |
+| reward_search | when animal try to pick a reward, inform if there was a reward to pick or not |  |
 | reward_delivery | when delivering a reward |  |
 | reward_flushing | when flushing any reward |  |
 | phase_completion | animal completes a phase (when exiting the room) |  |
