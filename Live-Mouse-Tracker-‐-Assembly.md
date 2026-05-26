@@ -46,6 +46,7 @@ Their placement must not interfere with the camera's vertical alignment and shou
 
 > [!IMPORTANT]
 > The support of the camera (where you place the clamps) must be directed towards the front side of the LMT base (the side where cables go out and with the opening to access antennas).
+> See the image above in the _Assemble the aluminium camera structure_ section.
 
 <img height="250" src="https://github.com/user-attachments/assets/d52bc2fc-5ecf-406d-8539-856c1cd5c820" />
 <img height="250" src="https://github.com/user-attachments/assets/05c321dd-f82e-4ed1-a2a4-8185ba0347f9" />
