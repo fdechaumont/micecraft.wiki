@@ -1,4 +1,5 @@
 [Introduction](https://github.com/fdechaumont/micecraft/wiki)
+[FAQ](https://github.com/fdechaumont/micecraft/wiki/FAQ]
 
 # Getting Started
 * [Create you own Micecraft device](https://github.com/fdechaumont/micecraft/wiki/Create-your-own-MiceCraft-device)
@@ -25,5 +26,3 @@
     * [Experiment](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-experiment)
     * [Interface](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-interface)
     * [Analysis](https://github.com/fdechaumont/micecraft/wiki/Example:-Visual-Discrimination-‐-analysis)
-
-[FAQ](https://github.com/fdechaumont/micecraft/wiki/FAQ]
