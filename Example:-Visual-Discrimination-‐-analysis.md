@@ -1,3 +1,4 @@
+The code [HERE](https://github.com/fdechaumont/micecraft/tree/main/src/micecraft/examples/experiments/visualdiscrimination) read logs file and transform them into csv files and also create a report of the experiment usable by everyone.
 Datas are stored in a log file. We parse every line of this file to recover our data and place it inside a csv file. In the experiment we log every information we need (and more) with a specific tag for an easy recovering. A tag is the first message between brackets and without space in a log line. The parsing consist to check the tag of every line and get information from it if needed. There is also the `[warning]` tag that is an additional tag placed before any other tag. It is used for various guard checks, debugging and for pointing errors.
 
 Here is the list of all tags used in this example experiment, and if a warning message of this tag exist.
