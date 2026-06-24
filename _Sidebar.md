@@ -1,6 +1,6 @@
 [Introduction](https://github.com/fdechaumont/micecraft/wiki)
 
-[FAQ](https://github.com/fdechaumont/micecraft/wiki/FAQ]
+[FAQ](https://github.com/fdechaumont/micecraft/wiki/FAQ)
 
 # Getting Started
 * [Create you own Micecraft device](https://github.com/fdechaumont/micecraft/wiki/Create-your-own-MiceCraft-device)
