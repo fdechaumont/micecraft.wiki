@@ -1,4 +1,5 @@
 [Introduction](https://github.com/fdechaumont/micecraft/wiki)
+
 [FAQ](https://github.com/fdechaumont/micecraft/wiki/FAQ]
 
 # Getting Started
