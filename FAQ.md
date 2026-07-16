@@ -1,3 +1,5 @@
+# MiceCraft
+
 ## I cannot place my touchscreen correctly on a block wall.
 You must break the parts that blocked the touchscreen with a clamp and remove them. It will not impact the stability of it.
 
@@ -10,3 +12,6 @@ This functionnality is already implemented in the Gate script. After creating yo
 The floor of an LMT, when powered, can produce a significant amount of electromagnetic radiation. This can interfere with the RFID reading of a gate located in the same room. Check, by disconnecting the power to all LMT floors in the room, that the door can read the RFID chip. If it does not works, the problem lies elsewhere; please continue searching this FAQ or ask your question on Discord. Otherwise, simply use the door under one of the following two conditions:
 - The power to the LMTs in the room must be disconnected.
 - The power to the LMTs in the room is connected, but the LMT software is running.
+
+
+# LMT
