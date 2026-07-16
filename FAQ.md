@@ -1,10 +1,10 @@
 # MiceCraft
 
-## I cannot place my touchscreen correctly on a block wall.
+### I cannot place my touchscreen correctly on a block wall.
 You must break the parts that blocked the touchscreen with a clamp and remove them. It will not impact the stability of it.
 
 
-## How to connect a LMT to a gate ?
+### How to connect a LMT to a gate ?
 This functionnality is already implemented in the Gate script. After creating your Gate object (see [this script](https://github.com/fdechaumont/micecraft/blob/main/src/micecraft/devices/gate/Gate.py#L311), use the methods `.setLMTSideA(True)` or `.LMTSideB(True)` to tell the gate there is an LMT on the specified side. Everything else is already taken care of.
 
 
