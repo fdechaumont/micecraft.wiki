@@ -1,4 +1,4 @@
-## I cannot place my touchscreen, something block it on the lower part.
+## I cannot place my touchscreen correctly on a block wall.
 You must break the parts that blocked the touchscreen with a clamp and remove them. It will not impact the stability of the block.
 
 
