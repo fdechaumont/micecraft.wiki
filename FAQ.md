@@ -1,5 +1,11 @@
 # MiceCraft
 
+### My touchscreen works but no touch is detected.
+It is probably due to the touchscreen set in "Mouse Emulation" mode (by default). You must plug a keyboard on the touchscreen, escape from the touchscreen python script (with escape, "Q" or "X" key). When on the desktop of the touchscreen, right click, go to "Desktop Preferences...". Search for the "Screens" menu on the left, right-click on the HDMI screen and go to "Touchscreen" >> "Mode" >> "Multitouch" (cf image below, the "Mouse Emulation" is set as default so you must change it to "Multitouch").
+
+<img width="752" height="416" alt="image" src="https://github.com/user-attachments/assets/91400536-e67d-4064-9428-b2a6ea039ae2" />
+
+
 ### I cannot place my touchscreen correctly on a block wall.
 You must break the parts that blocked the touchscreen with a clamp and remove them. It will not impact the stability of it.
 
