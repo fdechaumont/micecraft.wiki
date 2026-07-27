@@ -20,7 +20,7 @@ It is probably due to the touchscreen set in "Mouse Emulation" mode (by default)
 
 Note: to have access to the "Mode" menu, a touchscreen must be selected (e.g. "10-005d Goodix..." in the picture)
 
-<img width="752" height="416" alt="image" src="https://github.com/user-attachments/assets/91400536-e67d-4064-9428-b2a6ea039ae2" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/91400536-e67d-4064-9428-b2a6ea039ae2" />
 
 
 ### A Gate script stop a the beginning and stop at motor initialisation.
@@ -32,7 +32,7 @@ With the software and the U2D2 board connected to your compûter, you must scan 
 - scan for the side B motor only with DYNAMIXEL software (1 000 000 bps and ID 0-3 is enough)
 - set this motor ID to 2
 - unplug your specific cable and re-plug all other cables as they were
-<img width="1548" height="688" alt="side_B_motor_configuration" src="https://github.com/user-attachments/assets/f5c009c0-db07-4656-8e85-b8a7d8ba5b78" />
+<img height="300" alt="side_B_motor_configuration" src="https://github.com/user-attachments/assets/f5c009c0-db07-4656-8e85-b8a7d8ba5b78" />
 
 
 # LMT
