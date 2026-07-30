@@ -32,7 +32,7 @@ With the software and the U2D2 board connected to your compûter, you must scan 
 - scan for the side B motor only with DYNAMIXEL software (1 000 000 bps and ID 0-3 is enough)
 - set this motor ID to 2
 - unplug your specific cable and re-plug all other cables as they were
-<img height="300" alt="side_B_motor_configuration" src="https://github.com/user-attachments/assets/f5c009c0-db07-4656-8e85-b8a7d8ba5b78" />
+<img height="300" alt="side_B_motor_configuration" src="https://github.com/user-attachments/assets/a1ece698-0c73-48be-921f-919bab68bfd6" />
 
 
 # LMT
