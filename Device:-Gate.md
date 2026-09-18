@@ -19,7 +19,7 @@ The gate has several pre-programmed mode: todo: add video examples
 | --- | --- |
 | Only one animal in side A<br>Only one animal in side B | The gate lets one animal go through, and wait for its return in the housing area. |
 | Allow a single animal from side A to side B<br>Allow a single animal from side B to side A | The gate lets one animal at a time go through the gate from the A side to the B side. Then the gate waits for another animal from side A to get into the gate. In this mode, the animals cannot come back to side A. |
-| Allow multiple animals from A to B<br>Allow multiple animals from B to A | The gate will allow any number of animal to go though at once, but will ensure that the animals go from A to B but never from A to B |
+| Allow multiple animals from A to B<br>Allow multiple animals from B to A | The gate will allow any number of animal to go though at once, but will ensure that the animals go from A to B but never from B to A |
 | empty gate to side A & empty gate to side B | If animals are in the gate, the gate opens on the specified side and will close once no animal is present in the gate |
 | No order | The gate will not do anything. Still, safeties at doors are still on. (see safety section) |
 
