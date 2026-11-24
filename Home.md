@@ -2,16 +2,14 @@
 
 Micecraft is a Python package made to let researchers create their own social behavioral experiments with mice or rats in a modular and flexible way. 
 It synchronizes several standard building blocks together e.g. feeders, nose pokes, gates, water pums, touchscreens and hopefully even more in the future ! Each device is an open standard for low cost & better reproducibility.
-For instance, (see Example 1 below)
+For instance, we can study how mice learn using a touchscreen and a . See Example 1 below
+
 Micecraft is designed to be : 
-* Ethic: animals live in a large area in groups, get to a test zone voluntarily, are subject to minimal food/water restictions or human manipulations. Less stressed animals produce more accurate results ! 
-* Intuitive: a live interface allows to monitor experiments easily, live reports are emitted. Your experiment can thus be improved as fast as possible !
-* Exhaustive: experiments run 24/7, they are compatible with the [Live Mouse Tracker](https://micecraft.org/lmt/),   . In the end, you get the maximum out of each experiment.
-In short, Micecraft is made to free the imagination of behaviorists ! It let scientists focus on their protocol by handling all the basic hardware or software tasks.
+* **Ethic**: animals live in a large area in groups, get to a test zone voluntarily, are subject to minimal food/water restictions or human manipulations. Less stressed animals produce more accurate results ! 
+* **Intuitive**: a live interface allows to monitor experiments easily, live reports are emitted. Your experiment can thus be improved as fast as possible !
+* **Exhaustive**: experiments run 24/7, they are compatible with the [Live Mouse Tracker](https://micecraft.org/lmt/),   . In the end, you get the maximum out of each experiment.
+In short, Micecraft is made to free the imagination of behaviorists ! It let scientists focus on their protocol by handling all the basic hardware and software tasks.
 
-
-
-MiceCraft is designed to ease the creation of experiments from the hardware and software side. Currently, 
 
 # The MiceCraft eco-system
 
