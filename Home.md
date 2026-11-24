@@ -1,5 +1,9 @@
-Micecraft is a Python packagethat enables researchers to create their own social behavioral experiments with mice or rats in a modular and flexible way. 
+<!--# What is MiceCraft ? -->
+
+Micecraft is a Python package that enables researchers to create their own social behavioral experiments with mice or rats in a modular and flexible way. 
+
 It synchronizes several standard building blocks together, for examples feeders, nose pokes, gates, water pumps, touchscreens, cameras and, hopefully, even more in the future ! Each device follows an open standard to reduce cost and improve reproducibility.
+
 For instance, we can study how mice learn to recognize some images using a touchscreen and a water pump (see Example 1 below).
 
 Micecraft is designed to be : 
@@ -7,6 +11,7 @@ Micecraft is designed to be :
 * **Intuitive**: a live interface allows easy monitoring of experiments, live reports are generated and alerts are sent in case of major problems. Your experiment can thus be improved as quickly as possible.
 * **Exhaustive**: experiments run 24/7, they are compatible with the [Live Mouse Tracker](https://micecraft.org/lmt/), and it automatically saves the data. In the end, you get the maximum out of each experiment.
 In short, Micecraft is made to free the imagination of behaviorists ! It lets scientists focus on their protocol by handling all the basic hardware or software tasks.
+
 
 # The MiceCraft eco-system
 
