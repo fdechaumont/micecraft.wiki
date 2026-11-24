@@ -1,38 +1,14 @@
-# What is MiceCraft ?
+<!--# What is MiceCraft ? -->
 
-The goal of MiceCraft is to let researchers and animal facilities create rich behavior experiments.
+Micecraft is a Python package made to let researchers create their own social behavioral experiments with mice or rats in a modular and flexible way. 
+It synchronizes several standard building blocks together e.g. feeders, nose pokes, gates, water pums, touchscreens and hopefully even more in the future ! Each device is an open standard for low cost & better reproducibility.
+For instance, (see Example 1 below)
+Micecraft is designed to be : 
+* Ethic: animals live in a large area in groups, get to a test zone voluntarily, are subject to minimal food/water restictions or human manipulations. Less stressed animals produce more accurate results ! 
+* Intuitive: a live interface allows to monitor experiments easily, live reports are emitted. Your experiment can thus be improved as fast as possible !
+* Exhaustive: experiments run 24/7, they are compatible with the [Live Mouse Tracker](https://micecraft.org/lmt/),   . In the end, you get the maximum out of each experiment.
+In short, Micecraft is made to free the imagination of behaviorists ! It let scientists focus on their protocol by handling all the basic hardware or software tasks.
 
-## for scientists:
-
-* MiceCraft is flexible: you create your own experiment, hardware and protocol, without concession.
-* You have full control of the running protocol.
-
-<img alt="image" src="https://github.com/user-attachments/assets/fec75e0b-2101-496c-8fff-c4c5a8aaa509" />
-
-
-## MiceCraft is ethic, welfare, safety of animals.
-
-MiceCraft first aim is to push forward animal study in an ethic way. MiceCraft is ethic because of those points:
-* MiceCraft provides devices that let animals live in group and get to their test voluntarily.
-* MiceCraft experiment reduces animal handling by human, making the animals less stressed.
-* MiceCraft runs 24/7: Main activity of rodents is by night, so they can get to test area when it's best time for them.
-* MiceCraft blocks have a roof: the animals are not scared to be catch by a human while the experiment is running.
-* MiceCraft encourage not using water or food restriction in the protocols: we try to publish equivalent of existing experiment to show this is not needed.
-* MiceCraft provides live interface for monitoring experiments, and live report to watch complete results to read results and improve experiment protocols.
-* MiceCraft display layer let you create screens showing live experiments running in any place: office, animal facility, boss' office, building hall so that everybody can see experiments running increasing transparency and discussions over protocols.
-* MiceCraft protocols are coded in python. Hardware is open. Therefore replicating an experiment is really possible.
-* A lot of labs are dealing with all the hardware/software problems. MiceCraft is designed to respond to all basic tasks that a behaviorist would need by bringing software and hardware that is always needed, letting scientists focus on their own specific devices that they need to study.
-* Get the maximum amount of data per experiment, making each animal tested meaningful in term of data.
-
-MiceCraft also brings:
-
-* Speed & efficiency: 
-* Imagination
-* Fiber
-* Housing condition Home cage monitoring
-* Without punishment
-* Phase Auto
-* Low Cost / disseminable * Scaling: Replicate
 
 
 MiceCraft is designed to ease the creation of experiments from the hardware and software side. Currently, 
