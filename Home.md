@@ -1,15 +1,12 @@
-<!--# What is MiceCraft ? -->
-
-Micecraft is a Python package made to let researchers create their own social behavioral experiments with mice or rats in a modular and flexible way. 
-It synchronizes several standard building blocks together e.g. feeders, nose pokes, gates, water pums, touchscreens and hopefully even more in the future ! Each device is an open standard for low cost & better reproducibility.
-For instance, we can study how mice learn using a touchscreen and a . See Example 1 below
+Micecraft is a Python packagethat enables researchers to create their own social behavioral experiments with mice or rats in a modular and flexible way. 
+It synchronizes several standard building blocks together, for examples feeders, nose pokes, gates, water pumps, touchscreens, cameras and, hopefully, even more in the future ! Each device follows an open standard to reduce cost and improve reproducibility.
+For instance, we can study how mice learn to recognize some images using a touchscreen and a water pump (see Example 1 below).
 
 Micecraft is designed to be : 
-* **Ethic**: animals live in a large area in groups, get to a test zone voluntarily, are subject to minimal food/water restictions or human manipulations. Less stressed animals produce more accurate results ! 
-* **Intuitive**: a live interface allows to monitor experiments easily, live reports are emitted. Your experiment can thus be improved as fast as possible !
-* **Exhaustive**: experiments run 24/7, they are compatible with the [Live Mouse Tracker](https://micecraft.org/lmt/),   . In the end, you get the maximum out of each experiment.
-In short, Micecraft is made to free the imagination of behaviorists ! It let scientists focus on their protocol by handling all the basic hardware and software tasks.
-
+* **Ethical**: animals live in groups in a large area, acccess a test zone voluntarily, and are subject to minimal food or water restictions and minimal human manipulation. Less stressed animals produce more accurate results.
+* **Intuitive**: a live interface allows easy monitoring of experiments, live reports are generated and alerts are sent in case of major problems. Your experiment can thus be improved as quickly as possible.
+* **Exhaustive**: experiments run 24/7, they are compatible with the [Live Mouse Tracker](https://micecraft.org/lmt/), and it automatically saves the data. In the end, you get the maximum out of each experiment.
+In short, Micecraft is made to free the imagination of behaviorists ! It lets scientists focus on their protocol by handling all the basic hardware or software tasks.
 
 # The MiceCraft eco-system
 
